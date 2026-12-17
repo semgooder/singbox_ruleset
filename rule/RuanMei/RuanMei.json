@@ -1,0 +1,31 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "win7china.com",
+        "zuihuimai.com",
+        "saayaa.com",
+        "loogoo.com",
+        "ithome.com",
+        "dnsnut.com",
+        "vista123.com",
+        "ruanmei.cn",
+        "jimeng.com",
+        "cike.cn",
+        "souxia.com",
+        "ithome.net",
+        "wanhongbao.com",
+        "cooldock.com",
+        "yaodu365.com",
+        "ruanmei.com",
+        "win8china.com",
+        "lapin365.com",
+        "6655.com",
+        "henku.com",
+        "tweakcube.com",
+        "fengkeji.com"
+      ]
+    }
+  ],
+  "version": 2
+}

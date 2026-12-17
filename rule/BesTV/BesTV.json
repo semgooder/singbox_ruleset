@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "smgbb.cn",
+        "bestvcdn.net",
+        "bestvcdn.com",
+        "bestvcdn.cn",
+        "bestv.com.cn",
+        "bestvcdn.com.cn",
+        "bbtv.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

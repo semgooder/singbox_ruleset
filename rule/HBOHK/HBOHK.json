@@ -1,0 +1,35 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "wmff.warnermediacdn.com"
+      ],
+      "domain_suffix": [
+        "hboasia.com",
+        "hbogoprod-vod.akamaized.net",
+        "hboasia2-i.akamaihd.net",
+        "hbogoasia.hk",
+        "now.com.hk",
+        "hbogo.co.th",
+        "hbogoasia.sg",
+        "hbomaxcdn.com",
+        "hbogoasia.tw",
+        "nowe.com",
+        "hbogo.eu",
+        "hbogoasia.id",
+        "hbogoasia.com",
+        "nowe.hk",
+        "hboasia5-i.akamaihd.net",
+        "hbogoasia.ph",
+        "hbogo.com",
+        "hboasia4-i.akamaihd.net",
+        "now-tv.com",
+        "hboasia3-i.akamaihd.net",
+        "hboasialive.akamaized.net",
+        "hboasia1-i.akamaihd.net",
+        "now-ashare.com"
+      ]
+    }
+  ],
+  "version": 2
+}

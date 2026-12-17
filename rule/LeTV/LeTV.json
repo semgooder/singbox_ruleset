@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "lemall.com",
+        "letvcdn.com",
+        "letvstore.com",
+        "videougc.com",
+        "letvimg.com",
+        "letvlive.com",
+        "letv.com",
+        "lecloud.com",
+        "letvcloud.com",
+        "sanguowudi.com",
+        "letv8.com",
+        "le.com",
+        "lelecdn.com"
+      ]
+    }
+  ],
+  "version": 2
+}

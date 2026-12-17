@@ -1,0 +1,33 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "weinews.com.cn",
+        "wusuobuneng.cn",
+        "wusuobuneng.com.cn",
+        "weinews.cn",
+        "caixin.com",
+        "lifetmt.com.cn",
+        "wusuobuneng.org",
+        "icaing.cn",
+        "lifetmt.cn",
+        "caing.com",
+        "healthpoint.cn",
+        "wusuobuneng.com",
+        "caixinmedia.com",
+        "jianhangcaifu.com",
+        "caixinonline.com",
+        "lifetmt.org",
+        "healthpoint.com.cn",
+        "lifetmt.com",
+        "lifetmt.net",
+        "whyenjoy.com.cn",
+        "caixinmedia.com.cn",
+        "caing.cn",
+        "caixinmedia.cn",
+        "whyenjoy.com"
+      ]
+    }
+  ],
+  "version": 2
+}

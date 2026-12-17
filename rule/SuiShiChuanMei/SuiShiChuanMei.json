@@ -1,0 +1,23 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "weibopie.com",
+        "socialjia.com",
+        "socialpls.com",
+        "quyaoya.cn",
+        "mipujia.com",
+        "smartsocial.cn",
+        "ebaidutv.com",
+        "adsit.cn",
+        "aojiamarly.com",
+        "mipujia.cn",
+        "mobhui.cn",
+        "mobhui.com",
+        "91friend.com",
+        "quyaoya.com"
+      ]
+    }
+  ],
+  "version": 2
+}

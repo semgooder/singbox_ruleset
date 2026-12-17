@@ -1,0 +1,34 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "diditaxi.com.cn",
+        "didi-food.com",
+        "didistatic.com",
+        "cxyule.com",
+        "xiaojuchefu.cn",
+        "didiqiche.com",
+        "didiopenapi.com",
+        "didimobility.co.jp",
+        "didi.xin",
+        "udache.com",
+        "xiaojukeji.com",
+        "didiaustralia.blog",
+        "didiapp.net.cn",
+        "didichuxing.com",
+        "didimobility.com",
+        "apptaxi.com.cn",
+        "didi.cn",
+        "didiyun.org",
+        "didiwuxian.com",
+        "didialift.com",
+        "didiyun.com",
+        "diditaxi.com",
+        "didiyunapi.com",
+        "didiglobal.com",
+        "juyanwenjuan.com"
+      ]
+    }
+  ],
+  "version": 2
+}

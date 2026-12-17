@@ -1,0 +1,31 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "rarbg.me",
+        "rarbgunblock.org",
+        "rarbgproxy.org",
+        "rarbg.to",
+        "rarbg.unblocked.vc",
+        "rarbg.bypassed.org",
+        "rarbgmirror.com",
+        "rarbgprx.org",
+        "rarbggo.org",
+        "rarbgget.org",
+        "proxyrarbg.org",
+        "dyncdn.me",
+        "rarbgmirror.org",
+        "rarbgmirror.xyz",
+        "rarbgaccessed.org",
+        "rarbg.link",
+        "rarbgs.com",
+        "rarbgaccess.org",
+        "rarbgway.org",
+        "rarbgto.org",
+        "rarbgunblock.com",
+        "rarbg.is"
+      ]
+    }
+  ],
+  "version": 2
+}

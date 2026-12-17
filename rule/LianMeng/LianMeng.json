@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "2333333333333.com",
+        "ulikecam.mobi",
+        "qmoji.mobi",
+        "bqtalk.com",
+        "faceu.com",
+        "heycan.com",
+        "qmoji.net",
+        "ulikecam.cn",
+        "faceu.mobi",
+        "ulikecam.net",
+        "faceu.com.cn",
+        "faceu.net",
+        "ulikecam.com"
+      ]
+    }
+  ],
+  "version": 2
+}

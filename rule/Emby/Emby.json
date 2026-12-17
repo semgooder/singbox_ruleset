@@ -1,0 +1,69 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "notnetflix.cos.cat",
+        "emby.enjoyit.eu.org",
+        "emby.lcloud.wiki"
+      ],
+      "domain_keyword": [
+        "jmsooo",
+        "emby.wtf",
+        "odysseyplus"
+      ],
+      "domain_suffix": [
+        "ntt1.jmsooo.com",
+        "285286.xyz",
+        "jellyfin.xeton.dev",
+        "xmsl.org",
+        "emby.nexitally.com",
+        "ohhhh.org",
+        "movie.xeton.dev",
+        "123456.al",
+        "poloemby.xyz",
+        "emby.mdss.cloud",
+        "emby.cjpc.cc",
+        "emby.maying.club",
+        "pilipiliultra.com",
+        "cf1.jmsooo.com",
+        "emby.ytoo.li",
+        "emby.ok.edu.hk",
+        "agahk1.jmsooo.com",
+        "emby.xeton.dev",
+        "emby.mcwy.me",
+        "line.emby.men",
+        "aws.jmsooo.com",
+        "emby.neko.edu.rs",
+        "emby.cristiamo.top",
+        "emby.prprcloud.com",
+        "emby.wtf",
+        "peachmv.me",
+        "pornemby.club",
+        "emby.paoche.ooo",
+        "emby.immtel.com",
+        "embymv.tk",
+        "plusmedia.site",
+        "servers.xeton.dev",
+        "embyplus.org",
+        "emby.cjpc.tv",
+        "emby.flowercloud.yt",
+        "emby.nyancat.net",
+        "embyserver.ga",
+        "imetyou.top",
+        "emby.cjpc.xyz",
+        "hinet.jmsooo.com",
+        "agajp1.jmsooo.com",
+        "jellyfin.asia",
+        "cristiamo.xyz",
+        "agasg1.jmsooo.com",
+        "mickeycloud.com"
+      ]
+    },
+    {
+      "process_name": [
+        "com.mb.android"
+      ]
+    }
+  ],
+  "version": 2
+}
