@@ -2,14 +2,14 @@
   "rules": [
     {
       "domain_suffix": [
-        "zdm.net",
-        "zhidemai.com",
-        "smzdmimg.com",
-        "valueq-sea.com",
-        "smzdm.com",
         "faxianpindao.com",
-        "wanwuzhinan.com",
         "quaolai.com",
+        "valueq-sea.com",
+        "smzdmimg.com",
+        "zhidemai.com",
+        "wanwuzhinan.com",
+        "zdm.net",
+        "smzdm.com",
         "zdmimg.com"
       ]
     }

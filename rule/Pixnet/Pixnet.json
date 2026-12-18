@@ -2,15 +2,15 @@
   "rules": [
     {
       "domain_suffix": [
-        "pixfs.net",
-        "pixnet.tw",
-        "pixnet.cc",
-        "pixnet.net",
         "pimg.tw",
-        "pixinsight.com.tw",
-        "pixnet.pro",
+        "pixplug.in",
+        "pixfs.net",
         "pixanalytics.com",
-        "pixplug.in"
+        "pixnet.pro",
+        "pixnet.tw",
+        "pixnet.net",
+        "pixinsight.com.tw",
+        "pixnet.cc"
       ]
     }
   ],

@@ -2,18 +2,18 @@
   "rules": [
     {
       "domain_suffix": [
-        "wikivoyage.org",
-        "wikileaks.org",
         "wikisource.org",
-        "wikinews.org",
-        "wiktionary.org",
-        "mediawiki.org",
-        "wikibooks.org",
-        "wikimedia.org",
-        "wikiquote.org",
-        "wikidata.org",
         "wikiversity.org",
-        "wikipedia.org"
+        "wikipedia.org",
+        "wikimedia.org",
+        "wikibooks.org",
+        "wiktionary.org",
+        "wikidata.org",
+        "wikiquote.org",
+        "wikinews.org",
+        "mediawiki.org",
+        "wikivoyage.org",
+        "wikileaks.org"
       ]
     }
   ],

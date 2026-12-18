@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "moweather.com",
         "airnut.com",
-        "mojicb.com",
-        "moji.com",
         "xiaomo.cn",
         "mojitest.com",
-        "mojichina.com"
+        "mojicb.com",
+        "moji.com",
+        "mojichina.com",
+        "moweather.com"
       ]
     }
   ],

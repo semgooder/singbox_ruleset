@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "slideshare.com",
         "slideshare.net",
+        "slideshare.com",
         "slidesharecdn.com"
       ]
     }

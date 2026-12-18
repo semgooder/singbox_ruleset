@@ -2,35 +2,35 @@
   "rules": [
     {
       "domain": [
-        "dmqdd6hw24ucf.cloudfront.net",
-        "d27xxe7juh1us6.cloudfront.net",
         "d1v5ir2lpwr8os.cloudfront.net",
+        "d25xi40x97liuc.cloudfront.net",
+        "dmqdd6hw24ucf.cloudfront.net",
         "d22qjgkvxw22r6.cloudfront.net",
-        "d25xi40x97liuc.cloudfront.net"
+        "d27xxe7juh1us6.cloudfront.net"
       ],
       "domain_keyword": [
         "avoddashs"
       ],
       "domain_suffix": [
-        "amazonprimevideos.com",
-        "primevideo.tv",
-        "fls-na.amazon.com",
-        "primevideo.cc",
-        "aiv-cdn.net",
-        "primevideo.org",
-        "atv-ps.amazon.com",
-        "amazonprimevideo.cn",
-        "media-amazon.com",
-        "prime-video.com",
-        "primevideo.info",
-        "amazonprimevideo.com.cn",
-        "amazonvideo.cc",
-        "avodmp4s3ww-a.akamaihd.net",
-        "primevideo.com",
         "llnwd.net",
-        "amazonvideo.com",
+        "pv-cdn.net",
+        "amazonvideo.cc",
+        "aiv-cdn.net",
+        "fls-na.amazon.com",
+        "avodmp4s3ww-a.akamaihd.net",
+        "amazonprimevideo.com.cn",
+        "amazonprimevideos.com",
+        "primevideo.info",
         "aiv-delivery.net",
-        "pv-cdn.net"
+        "atv-ps.amazon.com",
+        "prime-video.com",
+        "primevideo.cc",
+        "primevideo.org",
+        "amazonprimevideo.cn",
+        "amazonvideo.com",
+        "media-amazon.com",
+        "primevideo.tv",
+        "primevideo.com"
       ]
     },
     {

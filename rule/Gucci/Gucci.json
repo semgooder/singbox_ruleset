@@ -2,12 +2,12 @@
   "rules": [
     {
       "domain_suffix": [
-        "guccimuseo.com",
-        "gucci.cn",
-        "gucci.com",
-        "guccitimeless.com",
         "regiongold.com",
-        "chimeforchange.org"
+        "guccitimeless.com",
+        "chimeforchange.org",
+        "gucci.cn",
+        "guccimuseo.com",
+        "gucci.com"
       ]
     }
   ],

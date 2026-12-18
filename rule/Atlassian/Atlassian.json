@@ -2,11 +2,11 @@
   "rules": [
     {
       "domain_suffix": [
-        "trellocdn.com",
+        "trello.com",
         "statuspage.io",
-        "bitbucket.org",
         "atlassian.com",
-        "trello.com"
+        "bitbucket.org",
+        "trellocdn.com"
       ]
     }
   ],

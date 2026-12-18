@@ -2,22 +2,22 @@
   "rules": [
     {
       "domain_suffix": [
+        "shangketang.com",
         "aicdn4.com",
+        "upai.com",
+        "upyun.com",
+        "aicdn.com",
+        "sktcdn.com",
         "shangzhibo.tv",
         "aicdn3.com",
-        "authbus.com",
-        "zhidian-inc.cn",
-        "yupoo.com",
-        "aicdn.com",
-        "shangketang.com",
+        "aicdn2.com",
+        "upaiyun.com",
         "upcdn.net",
-        "upai.com",
+        "yupoo.com",
+        "zhidian-inc.cn",
         "oncdp.com",
         "aicdn5.com",
-        "sktcdn.com",
-        "upaiyun.com",
-        "upyun.com",
-        "aicdn2.com"
+        "authbus.com"
       ]
     }
   ],

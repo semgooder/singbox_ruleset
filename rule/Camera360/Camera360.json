@@ -2,14 +2,14 @@
   "rules": [
     {
       "domain_suffix": [
-        "ypjc.cloud",
-        "saladvideo.com",
         "yipai.info",
+        "saladvideo.com",
         "camera360.com",
+        "ypjc.cloud",
         "52photo.com",
-        "360in.com",
         "yipai360.com",
-        "c360dn.com"
+        "c360dn.com",
+        "360in.com"
       ]
     }
   ],

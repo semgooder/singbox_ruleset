@@ -3,19 +3,19 @@
     {
       "domain_suffix": [
         "kotlinlang.org",
+        "jetbrains.org",
+        "jetbrains.ai",
+        "intellij.com",
+        "jetbrains.space",
         "intellij.net",
         "jetbrains.com",
-        "jetbrains.ai",
-        "datalore.io",
         "jetbrains.io",
+        "kotlinconf.com",
         "jetbrains.net",
         "grazie.ai",
-        "intellij.com",
-        "kotlinconf.com",
         "intellij.org",
-        "jetbrains.org",
         "jetbrains.team",
-        "jetbrains.space"
+        "datalore.io"
       ]
     }
   ],

@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "hinet.net",
-        "gtlsca.nat.gov.tw",
         "cht.com.tw",
-        "chtf.org.tw",
         "litv.tv",
+        "chtf.org.tw",
+        "gtlsca.nat.gov.tw",
+        "emome.net",
         "xuite.net",
-        "emome.net"
+        "hinet.net"
       ]
     }
   ],

@@ -2,9 +2,9 @@
   "rules": [
     {
       "domain_suffix": [
-        "ifanfou.cn",
         "comum.cn",
         "comox.cn",
+        "ifanfou.cn",
         "mlj130.cn"
       ]
     }

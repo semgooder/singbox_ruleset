@@ -7,8 +7,8 @@
         "account.synology.com"
       ],
       "domain_suffix": [
-        "download.synology.com",
         "quickconnect.to",
+        "download.synology.com",
         "quickconnect.com"
       ]
     }

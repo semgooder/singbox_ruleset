@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain": [
-        "statici.icloud.com",
         "fmfmobile.icloud.com",
+        "statici.icloud.com",
         "fmipmobile.icloud.com"
       ]
     }

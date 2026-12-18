@@ -2,25 +2,25 @@
   "rules": [
     {
       "domain_suffix": [
-        "xinghua.org.cn",
-        "ibmcampus.com",
-        "zhiding.com.cn",
-        "correlation-one.cn",
-        "51jobcdn.com",
-        "wuyoudagong.com",
         "maketion.com",
-        "yingjiesheng.org",
-        "51jingying.com",
-        "51miduoduo.com",
-        "51job.com",
-        "51hr.com",
-        "yingjiesheng.com",
-        "51mdd.com",
-        "51laiqiang.com",
-        "51ideal.com",
+        "zhiding.com.cn",
         "myyjs.com",
         "coolping.com",
-        "yingjiesheng.net"
+        "correlation-one.cn",
+        "yingjiesheng.org",
+        "51ideal.com",
+        "ibmcampus.com",
+        "51job.com",
+        "xinghua.org.cn",
+        "51jingying.com",
+        "51jobcdn.com",
+        "yingjiesheng.com",
+        "51hr.com",
+        "51laiqiang.com",
+        "51miduoduo.com",
+        "yingjiesheng.net",
+        "wuyoudagong.com",
+        "51mdd.com"
       ]
     }
   ],

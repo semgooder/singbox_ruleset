@@ -2,9 +2,9 @@
   "rules": [
     {
       "domain_suffix": [
+        "okex.com",
         "oklink.com",
-        "okx.com",
-        "okex.com"
+        "okx.com"
       ]
     }
   ],

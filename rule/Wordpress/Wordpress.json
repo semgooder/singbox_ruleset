@@ -2,14 +2,14 @@
   "rules": [
     {
       "domain_suffix": [
-        "wordpress.tv",
         "wordpress.com",
-        "wp.com",
-        "wpvip.com",
+        "wordpress.org",
         "wp-themes.com",
-        "videopress.com",
         "w.org",
-        "wordpress.org"
+        "videopress.com",
+        "wordpress.tv",
+        "wpvip.com",
+        "wp.com"
       ]
     }
   ],

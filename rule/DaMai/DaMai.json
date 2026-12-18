@@ -2,17 +2,17 @@
   "rules": [
     {
       "domain_suffix": [
-        "piao.com.cn",
-        "dmcdn.cn",
+        "piaogroup.com",
+        "maitix.net",
         "damaicdn.cn",
         "baotoo.com",
-        "damai.cn",
-        "yanchupiaojia.com",
-        "piaogroup.com",
-        "maitix.com",
-        "maitix.net",
         "jtwsm.cn",
-        "maikr.com"
+        "maitix.com",
+        "damai.cn",
+        "piao.com.cn",
+        "yanchupiaojia.com",
+        "maikr.com",
+        "dmcdn.cn"
       ]
     }
   ],

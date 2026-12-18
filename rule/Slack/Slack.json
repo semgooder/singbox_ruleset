@@ -2,17 +2,17 @@
   "rules": [
     {
       "domain_suffix": [
+        "slackcertified.com",
         "slack-files.com",
-        "slackb.com",
         "slack-msgs.com",
+        "slackb.com",
         "slack-core.com",
-        "slack-imgs.com",
         "slack-redir.net",
         "slack.com",
         "slackhq.com",
+        "slack-edge.com",
         "slackdemo.com",
-        "slackcertified.com",
-        "slack-edge.com"
+        "slack-imgs.com"
       ]
     }
   ],
