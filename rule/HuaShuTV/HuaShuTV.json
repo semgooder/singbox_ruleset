@@ -2,12 +2,12 @@
   "rules": [
     {
       "domain_suffix": [
+        "wasumedia.cn",
         "wasu.cn",
         "hzcnc.com",
-        "hzman.net",
+        "hzdtv.tv",
         "wasu.tv",
-        "wasumedia.cn",
-        "hzdtv.tv"
+        "hzman.net"
       ]
     }
   ],

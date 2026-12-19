@@ -2,18 +2,18 @@
   "rules": [
     {
       "domain_suffix": [
-        "hemashare.cn",
-        "marioin.com",
         "rextech.cn",
-        "freshhema.com",
-        "mariowap.com",
-        "rexpos.cn",
-        "hemaos.com",
-        "hemamax.com",
-        "marioall.com",
         "shyhhema.com",
+        "freshhema.com",
+        "hemaapi.cn",
+        "hemamax.com",
+        "marioin.com",
+        "mariowap.com",
+        "marioall.com",
         "hemaopen.cn",
-        "hemaapi.cn"
+        "hemashare.cn",
+        "rexpos.cn",
+        "hemaos.com"
       ]
     }
   ],

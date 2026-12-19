@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "dns.alidns.com",
         "doh.pub",
+        "dns.alidns.com",
         "doh.360.cn"
       ],
       "ip_cidr": [

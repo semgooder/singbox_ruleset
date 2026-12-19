@@ -2,15 +2,15 @@
   "rules": [
     {
       "domain_suffix": [
-        "bing.net",
-        "bingvisualsearch.com",
+        "bingapistatistics.com",
         "bing.com",
-        "bing.com.cn",
+        "bingvisualsearch.com",
+        "bing.net",
         "bingworld.com",
         "bingads.com",
-        "bingapistatistics.com",
         "bingagencyawards.com",
-        "bingsandbox.com"
+        "bingsandbox.com",
+        "bing.com.cn"
       ]
     }
   ],

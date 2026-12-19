@@ -2,16 +2,16 @@
   "rules": [
     {
       "domain_suffix": [
-        "teambition.net",
-        "jianliao.com",
-        "tburl.in",
-        "teambition.io",
-        "project.ai",
-        "teambitionapis.com",
-        "today.ai",
         "tbapp.com",
+        "today.ai",
+        "jianliao.com",
+        "talk.ai",
         "teambition.com",
-        "talk.ai"
+        "teambition.io",
+        "teambition.net",
+        "project.ai",
+        "tburl.in",
+        "teambitionapis.com"
       ]
     }
   ],

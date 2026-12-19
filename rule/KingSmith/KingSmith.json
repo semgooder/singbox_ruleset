@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "kingsmith.com.cn",
         "kingsmith.cn",
+        "kingsmith.com.cn",
         "walkingpad.com",
         "walkingpad.cn"
       ]

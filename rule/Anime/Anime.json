@@ -2,19 +2,19 @@
   "rules": [
     {
       "domain_suffix": [
-        "crunchyroll.com",
-        "gogocdn.net",
-        "vrv.co",
-        "hidive.com",
-        "funimation.com",
-        "gogoanime.vc",
-        "9anime.ws",
-        "gogoanime.wiki",
-        "9anime.to",
-        "9anime.cz",
-        "gogo-load.com",
         "9anime.id",
-        "animedao-tv.com"
+        "crunchyroll.com",
+        "gogo-load.com",
+        "9anime.ws",
+        "9anime.cz",
+        "gogocdn.net",
+        "hidive.com",
+        "gogoanime.vc",
+        "gogoanime.wiki",
+        "animedao-tv.com",
+        "vrv.co",
+        "9anime.to",
+        "funimation.com"
       ]
     }
   ],

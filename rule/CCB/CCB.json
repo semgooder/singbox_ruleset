@@ -2,24 +2,24 @@
   "rules": [
     {
       "domain_suffix": [
-        "ccb-life.com.cn",
-        "ccbfund.cn",
-        "ccbtrust.com.cn",
-        "ccblife-test.com.cn",
-        "ccbfund.com",
-        "ccbleasing.com",
-        "ccb.com",
-        "ccbintl.com.hk",
-        "ccbseoul.com",
-        "ccbfund.com.cn",
-        "ccbcos.com",
-        "ccbhome.net",
-        "ccbxt.com",
         "ccbfutures.cn",
-        "ccb.cn",
-        "ccb.com.cn",
+        "ccbseoul.com",
+        "ccbleasing.com",
+        "ccb-life.com.cn",
         "ccbhome.cn",
-        "ccbfutures.com"
+        "ccbintl.com.hk",
+        "ccbtrust.com.cn",
+        "ccbfund.com",
+        "ccb.com.cn",
+        "ccblife-test.com.cn",
+        "ccbfund.com.cn",
+        "ccb.com",
+        "ccbfund.cn",
+        "ccbcos.com",
+        "ccbfutures.com",
+        "ccbxt.com",
+        "ccb.cn",
+        "ccbhome.net"
       ]
     }
   ],

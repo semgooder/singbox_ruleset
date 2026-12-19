@@ -2,27 +2,27 @@
   "rules": [
     {
       "domain_suffix": [
-        "docs.rs",
+        "thunderbird.net",
+        "crates.io",
         "sentry.prod.mozaws.net",
-        "firefox.com",
+        "mozilla.net",
+        "rust-lang.org",
+        "media.prod.mdn.mozit.cloud",
+        "bugzilla.org",
+        "firefox.com.cn",
         "seamonkey-project.org",
+        "getpocket.com",
         "mozilla.community",
+        "firefox.com",
+        "mofoprod.net",
+        "rustup.rs",
+        "docs.rs",
         "extensionworkshop.com",
         "mdn.mozillademos.org",
         "mozilla.org",
         "pocket-image-cache.com",
-        "rust-lang.org",
         "mozilla.com",
-        "firefoxusercontent.com",
-        "thunderbird.net",
-        "mofoprod.net",
-        "rustup.rs",
-        "firefox.com.cn",
-        "bugzilla.org",
-        "media.prod.mdn.mozit.cloud",
-        "getpocket.com",
-        "crates.io",
-        "mozilla.net"
+        "firefoxusercontent.com"
       ]
     }
   ],

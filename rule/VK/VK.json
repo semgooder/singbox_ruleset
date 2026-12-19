@@ -3,12 +3,12 @@
     {
       "domain_suffix": [
         "vk.cc",
+        "vk-cdn.net",
         "vk-portal.net",
         "vk.com",
-        "vk-cdn.me",
-        "vk-cdn.net",
         "mvk.com",
-        "userapi.com"
+        "userapi.com",
+        "vk-cdn.me"
       ]
     }
   ],

@@ -2,25 +2,25 @@
   "rules": [
     {
       "domain": [
-        "steampowered.com.8686c.com",
-        "xz.pphimalayanrt.com",
-        "steamstatic.com.8686c.com",
-        "steampipe.steamcontent.tnkjmec.com",
-        "dl.steam.ksyna.com",
-        "wmsjsteam.com",
-        "st.dl.eccdnx.com",
-        "st.dl.bscstorage.net",
         "dl.steam.clngaa.com",
-        "dota2.wmsj.cn",
+        "st.dl.bscstorage.net",
+        "wmsjsteam.com",
+        "steampipe.steamcontent.tnkjmec.com",
+        "st.dl.eccdnx.com",
+        "csgo.wmsj.cn",
+        "xz.pphimalayanrt.com",
+        "steampowered.com.8686c.com",
         "st.dl.pinyuncloud.com",
-        "csgo.wmsj.cn"
+        "steamstatic.com.8686c.com",
+        "dl.steam.ksyna.com",
+        "dota2.wmsj.cn"
       ],
       "domain_suffix": [
         "cm.steampowered.com",
-        "steamcontent.com",
-        "steamserver.net",
         "steamchina.com",
-        "steamusercontent.com"
+        "steamusercontent.com",
+        "steamserver.net",
+        "steamcontent.com"
       ]
     }
   ],

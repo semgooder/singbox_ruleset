@@ -2,28 +2,28 @@
   "rules": [
     {
       "domain_suffix": [
+        "navismithapis-cdn.com",
         "api-p.videomarket.jp",
-        "minori.ph",
-        "dmmrex.com",
+        "dmm-extension.com",
+        "dmm.co.jp",
         "dmm.com",
         "dmmapis.com",
+        "wheel-soft.com",
+        "cosmiccute.com",
+        "minori.ph",
+        "akatsukiworks.com",
         "hibiki-site.com",
-        "dmm-extension.com",
+        "tenco.cc",
         "akabeesoft2.com",
         "akabeesoft3.com",
-        "tenco.cc",
-        "dmm.co.jp",
-        "navismithapis-cdn.com",
-        "wheel-soft.com",
-        "akatsukiworks.com",
         "alicesoft.com",
-        "dmm.hk",
+        "dmmrex.com",
         "ddo.jp",
-        "cosmiccute.com"
+        "dmm.hk"
       ],
       "ip_cidr": [
-        "125.6.189.7/32",
-        "203.104.209.7/32"
+        "203.104.209.7/32",
+        "125.6.189.7/32"
       ]
     }
   ],

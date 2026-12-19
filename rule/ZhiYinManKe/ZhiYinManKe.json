@@ -2,23 +2,23 @@
   "rules": [
     {
       "domain_suffix": [
+        "xiaomingtaiji.net",
+        "mkdata.top",
+        "mkzhan.com.cn",
+        "xiaomingtaiji.com",
+        "zymk.cn",
         "xiaoshuohui.net",
         "zymkcdn.com",
+        "mkzhan.net",
         "xiaomingtaiji.cc",
+        "xiaomingtaiji.com.cn",
         "mkzhan.cn",
-        "zymk.cn",
-        "mkdata.top",
+        "xiaoshuohui.com.cn",
+        "mkzcdn.com",
+        "mkzhan.com",
         "51kanmanhua.com",
         "xiaomingtaiji.cn",
-        "xiaomingtaiji.com.cn",
-        "xiaomingtaiji.com",
-        "xiaomingtaiji.net",
-        "mkzhan.com",
-        "mkpush.com",
-        "mkzcdn.com",
-        "xiaoshuohui.com.cn",
-        "mkzhan.com.cn",
-        "mkzhan.net"
+        "mkpush.com"
       ]
     }
   ],

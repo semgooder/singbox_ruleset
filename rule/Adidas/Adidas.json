@@ -2,25 +2,25 @@
   "rules": [
     {
       "domain_suffix": [
-        "adidas.ru",
         "adidas.com.cn",
-        "adidas.dk",
-        "adidas.nl",
-        "adidas.cz",
-        "adidas.be",
-        "adidas.se",
-        "adidas.com.tw",
-        "adidas.com",
-        "adidas.hu",
-        "adidas.ch",
-        "adidas.pl",
-        "adidas.co.uk",
-        "adidas.de",
-        "adidas.ie",
         "adidas.at",
-        "adidas.it",
+        "adidas.co.uk",
         "adidas.com.sa",
-        "adidas.co.in"
+        "adidas.ie",
+        "adidas.ch",
+        "adidas.cz",
+        "adidas.it",
+        "adidas.ru",
+        "adidas.be",
+        "adidas.dk",
+        "adidas.se",
+        "adidas.de",
+        "adidas.nl",
+        "adidas.co.in",
+        "adidas.com",
+        "adidas.pl",
+        "adidas.com.tw",
+        "adidas.hu"
       ]
     }
   ],

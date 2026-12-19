@@ -2,14 +2,14 @@
   "rules": [
     {
       "domain_suffix": [
-        "mogoo.com",
-        "biji.com",
         "saolife.com",
+        "luojilab.com",
+        "biji.com",
         "igetget.cn",
-        "ddmogo.com",
-        "sao.cn",
+        "mogoo.com",
         "igetget.com",
-        "luojilab.com"
+        "sao.cn",
+        "ddmogo.com"
       ]
     }
   ],

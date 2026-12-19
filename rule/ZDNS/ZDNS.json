@@ -3,17 +3,17 @@
     {
       "domain_suffix": [
         "zdnscloud.net",
-        "zdnscloud.org.cn",
-        "zdnscloud.cn",
-        "zcmbc.com.cn",
         "zdns.net.cn",
-        "zdns.org.cn",
-        "zdnscloud.com.cn",
-        "zdnscloud.biz",
-        "zdnscloud.net.cn",
+        "zdnscloud.cn",
         "zdnscloud.info",
+        "zcmbc.com.cn",
+        "zdnscloud.biz",
+        "zdnscloud.com.cn",
+        "zdnscloud.net.cn",
+        "zdns.org.cn",
+        "zdns.cn",
         "zdnscloud.com",
-        "zdns.cn"
+        "zdnscloud.org.cn"
       ]
     }
   ],
