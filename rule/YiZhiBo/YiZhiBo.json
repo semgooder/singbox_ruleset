@@ -2,11 +2,11 @@
   "rules": [
     {
       "domain_suffix": [
-        "yzbo.tv",
+        "liexiulive.com",
         "sndks.com",
-        "hifengli.com",
         "yizhibo.com",
-        "liexiulive.com"
+        "hifengli.com",
+        "yzbo.tv"
       ]
     }
   ],

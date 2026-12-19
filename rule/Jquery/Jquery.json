@@ -2,9 +2,9 @@
   "rules": [
     {
       "domain_suffix": [
-        "jquery.com",
+        "jquerymobile.com",
         "jqueryui.com",
-        "jquerymobile.com"
+        "jquery.com"
       ]
     }
   ],

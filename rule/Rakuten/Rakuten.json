@@ -2,24 +2,24 @@
   "rules": [
     {
       "domain_suffix": [
+        "rebates.jp",
+        "showtime.co.jp",
+        "r10.to",
         "infoseek.co.jp",
-        "ebates.com",
-        "rakuten.co.jp",
+        "rakuten.ca",
+        "r10s.com",
         "rakuten.com.tw",
         "rakuten.ne.jp",
-        "r10s.jp",
-        "rclon.com",
-        "viber.co.jp",
         "rakuten-static.com",
-        "r10.to",
         "rakuten.tw",
+        "ebates.com",
+        "rclon.com",
+        "r10s.jp",
         "rakuten.com",
-        "showtime.co.jp",
-        "r10s.com",
-        "rakuten.ca",
-        "o50.jp",
+        "rakuten.co.jp",
         "viber.com",
-        "rebates.jp"
+        "viber.co.jp",
+        "o50.jp"
       ]
     }
   ],

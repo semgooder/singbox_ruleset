@@ -2,24 +2,24 @@
   "rules": [
     {
       "domain_suffix": [
-        "clickedu.co.uk",
-        "faronics.com.sg",
-        "faronicswise.co.uk",
-        "deepfreeze.tech",
-        "deepfreeze.com",
-        "deepfreeze.eu",
-        "faronics.eu",
-        "faronics.kayako.com",
-        "faronics.tech",
-        "deepfreeze.co.uk",
-        "faronics.com",
-        "faronics.ca",
         "deepfreeze.com.br",
-        "deepfreeze.net",
-        "faronics.co.uk",
+        "faronics.tech",
+        "faronics.eu",
+        "faronics.com",
+        "deepfreeze.eu",
         "faronicslabs.com",
+        "faronicswise.com",
+        "faronics.com.sg",
+        "deepfreeze.co.uk",
+        "faronics.kayako.com",
+        "deepfreeze.tech",
+        "faronics.ca",
+        "faronics.co.uk",
+        "deepfreeze.com",
         "faronics.com.au",
-        "faronicswise.com"
+        "clickedu.co.uk",
+        "deepfreeze.net",
+        "faronicswise.co.uk"
       ]
     }
   ],

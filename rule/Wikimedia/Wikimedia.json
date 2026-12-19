@@ -2,26 +2,26 @@
   "rules": [
     {
       "domain_suffix": [
-        "wikiversity.org",
+        "wikibooks.org",
+        "wiktionary.org",
         "wmcloud.org",
         "wikiquote.org",
-        "wikisource.org",
-        "wikivoyage.org",
-        "wikileaks.org",
-        "wmfusercontent.org",
-        "wiktionary.org",
-        "wikimedia.org",
-        "wikibooks.org",
-        "wikimediafoundation.org",
-        "wikipedia.com",
-        "toolforge.org",
-        "wikipedia.org",
-        "wikimediacloud.org",
-        "wmflabs.org",
-        "wikidata.org",
         "w.wiki",
         "mediawiki.org",
-        "wikinews.org"
+        "wikisource.org",
+        "wikinews.org",
+        "wikimediacloud.org",
+        "wikidata.org",
+        "wikileaks.org",
+        "wikimediafoundation.org",
+        "wikiversity.org",
+        "wmfusercontent.org",
+        "wikipedia.org",
+        "toolforge.org",
+        "wikimedia.org",
+        "wikipedia.com",
+        "wikivoyage.org",
+        "wmflabs.org"
       ]
     }
   ],

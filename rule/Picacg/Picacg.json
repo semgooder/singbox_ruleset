@@ -2,16 +2,16 @@
   "rules": [
     {
       "domain_suffix": [
-        "bikac.xyz",
-        "wikawika.xyz",
-        "manhuabika.com",
-        "picacgy.com",
-        "bikaios.xyz",
-        "picacn.xyz",
-        "picacgp.com",
-        "bikaa.xyz",
         "picacomic.com",
-        "picacomic.xyz"
+        "picacgp.com",
+        "picacomic.xyz",
+        "bikaios.xyz",
+        "manhuabika.com",
+        "picacn.xyz",
+        "wikawika.xyz",
+        "bikac.xyz",
+        "bikaa.xyz",
+        "picacgy.com"
       ]
     }
   ],

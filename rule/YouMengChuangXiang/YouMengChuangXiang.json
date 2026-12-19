@@ -2,27 +2,27 @@
   "rules": [
     {
       "domain_suffix": [
-        "maozhuar.com",
-        "youmengchuangxiang.com",
         "maozhuar.com.cn",
-        "yblxyp.cn",
-        "fldvz.cn",
-        "ljnvb.cn",
-        "xuanyaodang.com",
-        "lzcmm9x.cn",
-        "smmdn.cn",
-        "97973.com",
         "sylqmn.cn",
         "shsyfzq.cn",
-        "jyjqdn.cn",
-        "xuanyaodang.net",
-        "xcmy0.cn",
+        "maozhuar.com",
+        "yblxyp.cn",
         "97973.com.cn",
-        "xuanyaodang.cn",
+        "fldvz.cn",
         "carrydj.com",
-        "maozhuar.cn",
+        "xuanyaodang.com",
+        "smmdn.cn",
+        "xcmy0.cn",
         "hj-dog.com",
-        "lccnxn.cn"
+        "lccnxn.cn",
+        "97973.com",
+        "ljnvb.cn",
+        "xuanyaodang.cn",
+        "youmengchuangxiang.com",
+        "xuanyaodang.net",
+        "jyjqdn.cn",
+        "lzcmm9x.cn",
+        "maozhuar.cn"
       ]
     }
   ],

@@ -2,12 +2,12 @@
   "rules": [
     {
       "domain_suffix": [
-        "baidiapp.com",
-        "kuaidi100.com",
+        "kuaidilab.com",
         "kd100.com",
-        "ckd.im",
+        "baidiapp.com",
         "baidinet.com",
-        "kuaidilab.com"
+        "kuaidi100.com",
+        "ckd.im"
       ]
     }
   ],

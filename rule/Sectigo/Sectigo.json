@@ -3,11 +3,11 @@
     {
       "domain_suffix": [
         "optimumssl.com",
-        "positivessl.com",
-        "instantssl.com",
-        "sectigo.com",
         "hackerguardian.com",
+        "sectigo.com",
         "enterprisessl.com",
+        "instantssl.com",
+        "positivessl.com",
         "usertrust.com"
       ]
     }

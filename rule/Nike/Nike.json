@@ -2,17 +2,17 @@
   "rules": [
     {
       "domain_suffix": [
-        "nike.com",
-        "nike.com.hk",
+        "static-nike.com",
+        "nike.com.br",
         "nikeinc.com.cn",
+        "nike.com",
+        "swoosh.com",
+        "nikecdn.com",
+        "nike.com.hk",
+        "niketracking.com",
         "nikestore.com.au",
         "swoo.sh",
-        "niketracking.com",
-        "swoosh.com",
-        "nikecloud.com",
-        "nikecdn.com",
-        "static-nike.com",
-        "nike.com.br"
+        "nikecloud.com"
       ]
     }
   ],

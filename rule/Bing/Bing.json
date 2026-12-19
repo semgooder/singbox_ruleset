@@ -3,14 +3,14 @@
     {
       "domain_suffix": [
         "bingapistatistics.com",
-        "bing.com",
-        "bingvisualsearch.com",
-        "bing.net",
-        "bingworld.com",
-        "bingads.com",
         "bingagencyawards.com",
-        "bingsandbox.com",
-        "bing.com.cn"
+        "bing.com.cn",
+        "bingads.com",
+        "bing.com",
+        "bing.net",
+        "bingvisualsearch.com",
+        "bingworld.com",
+        "bingsandbox.com"
       ]
     }
   ],

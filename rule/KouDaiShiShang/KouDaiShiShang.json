@@ -2,28 +2,28 @@
   "rules": [
     {
       "domain_suffix": [
-        "bibikan.cn",
-        "fangxin.com",
-        "koudai.com",
-        "youshop02.com",
-        "kou6ai.cn",
-        "geilicdn.com",
-        "youshop01.com",
-        "xihuan.com.cn",
-        "weidian-inc.com",
-        "geili.cn",
         "vdian.com",
+        "kou6ai.cn",
         "fang.xin",
-        "v5.cc",
         "youshop04.com",
         "weidian.cn",
-        "weidianfans.com",
-        "youshop03.com",
         "wdfangyi.com",
-        "weidian.com",
         "weidian.cc",
+        "fangxin.com",
+        "koudai.com",
         "91ruyu.com",
-        "koudai.cn"
+        "koudai.cn",
+        "geilicdn.com",
+        "xihuan.com.cn",
+        "v5.cc",
+        "youshop02.com",
+        "weidian-inc.com",
+        "weidian.com",
+        "youshop03.com",
+        "geili.cn",
+        "bibikan.cn",
+        "weidianfans.com",
+        "youshop01.com"
       ]
     }
   ],

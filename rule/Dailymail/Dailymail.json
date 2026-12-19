@@ -2,23 +2,23 @@
   "rules": [
     {
       "domain_suffix": [
-        "anm.co.uk",
-        "mol.im",
-        "thisismoney.co.uk",
-        "dailymail.com.au",
-        "dmgmediaprivacy.co.uk",
+        "mailonsunday.ie",
         "metro.co.uk",
-        "thismon.ee",
         "mailonline.co.uk",
+        "dailymail.co.uk",
+        "thismon.ee",
+        "dailymail.com",
+        "dailym.ai",
         "mailonline.com",
+        "anm.co.uk",
+        "mailonsunday.co.uk",
         "dailymail.dk",
         "mailhealth.com",
-        "dailymail.co.uk",
         "dailymailonline.com",
-        "mailonsunday.ie",
-        "dailym.ai",
-        "mailonsunday.co.uk",
-        "dailymail.com"
+        "dailymail.com.au",
+        "thisismoney.co.uk",
+        "mol.im",
+        "dmgmediaprivacy.co.uk"
       ]
     }
   ],

@@ -2,12 +2,12 @@
   "rules": [
     {
       "domain_suffix": [
-        "hkbnes.net",
-        "hkbn.com.hk",
         "hkbn.net",
-        "jos.com",
         "speedtest.com.hk",
-        "csifund.org"
+        "csifund.org",
+        "hkbnes.net",
+        "jos.com",
+        "hkbn.com.hk"
       ]
     }
   ],

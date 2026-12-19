@@ -2,11 +2,11 @@
   "rules": [
     {
       "domain_suffix": [
-        "protonmail.ch",
         "protonstatus.com",
         "pm.me",
-        "proton.me",
-        "protonmail.com"
+        "protonmail.com",
+        "protonmail.ch",
+        "proton.me"
       ]
     }
   ],

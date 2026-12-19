@@ -6,10 +6,10 @@
       ],
       "domain_suffix": [
         "notion.site",
-        "notion.com",
-        "notion.new",
         "notion.so",
-        "notion-static.com"
+        "notion-static.com",
+        "notion.new",
+        "notion.com"
       ]
     }
   ],

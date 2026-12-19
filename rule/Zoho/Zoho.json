@@ -2,19 +2,19 @@
   "rules": [
     {
       "domain_suffix": [
-        "zoho.com",
-        "zohomeetups.com",
+        "zohomerchandise.com",
+        "zohouniversity.com",
         "zoho.in",
-        "zohocdn.com",
+        "zoho.com.au",
+        "zohomeetups.com",
+        "zoho.eu",
         "zohoschools.com",
-        "zohostatic.in",
         "zohopublic.com",
         "zohostatic.com",
-        "zohowebstatic.com",
-        "zoho.com.au",
-        "zohouniversity.com",
-        "zohomerchandise.com",
-        "zoho.eu"
+        "zoho.com",
+        "zohostatic.in",
+        "zohocdn.com",
+        "zohowebstatic.com"
       ]
     }
   ],
