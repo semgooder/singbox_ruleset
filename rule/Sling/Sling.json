@@ -2,11 +2,11 @@
   "rules": [
     {
       "domain_suffix": [
-        "movenetworks.com",
-        "movetv.com",
-        "dishworld.com",
         "slinginternational.com",
-        "sling.com"
+        "movetv.com",
+        "sling.com",
+        "dishworld.com",
+        "movenetworks.com"
       ]
     }
   ],

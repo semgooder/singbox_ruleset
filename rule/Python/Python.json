@@ -2,12 +2,12 @@
   "rules": [
     {
       "domain_suffix": [
-        "pypa.io",
-        "pypi.org",
-        "pycon.org",
         "pythonhosted.org",
+        "pycon.org",
         "python.org",
-        "pypi.io"
+        "pypi.io",
+        "pypa.io",
+        "pypi.org"
       ]
     }
   ],

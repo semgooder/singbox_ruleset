@@ -2,19 +2,19 @@
   "rules": [
     {
       "domain_suffix": [
-        "globalsign.eu",
-        "globalsign.com.sg",
-        "globalsign.com.au",
-        "globalsign.es",
-        "globalsign.com",
+        "globalsign.nl",
         "globalsign-media.com",
         "globalsign.com.hk",
-        "globalsign.nl",
+        "globalsign.net",
+        "globalsign.com.sg",
+        "globalsign.com.au",
         "globalsign.ch",
         "globalsign.fr",
-        "globalsign.net",
+        "globalsign.eu",
         "globalsign.be",
-        "globalsign.co.uk"
+        "globalsign.co.uk",
+        "globalsign.es",
+        "globalsign.com"
       ]
     }
   ],

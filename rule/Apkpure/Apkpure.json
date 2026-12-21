@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "winudf.com",
         "pureapk.com",
+        "winudf.com",
         "cdnpure.com",
         "apkpure.com"
       ]

@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "jfrog.org",
         "jfrog.com",
+        "jfrog.org",
         "bintray.com"
       ]
     }

@@ -2,26 +2,26 @@
   "rules": [
     {
       "domain_suffix": [
+        "sousea.com",
+        "yiqisooimg.com",
+        "houseimg.com",
+        "esfimg.com",
+        "xhwhouse.com",
+        "dichan.com",
+        "xhwhouse.cn",
+        "dichan.net",
+        "xhaiwai.com",
+        "ljimg.com",
+        "ileju.cn",
+        "fangdudu.com",
+        "jiajuimg.com",
+        "91leju.cn",
+        "quanup.com",
         "leju.com",
         "ileju.com",
-        "sousea.com",
-        "dichan.net",
         "91leju.net",
-        "quanup.com",
-        "jiajuimg.com",
-        "xhwhouse.com",
-        "xhwhouse.cn",
-        "yiqisooimg.com",
-        "ileju.cn",
-        "houseimg.com",
         "leju.cn",
-        "fangdudu.com",
-        "ljimg.com",
-        "91leju.cn",
-        "91leju.com.cn",
-        "xhaiwai.com",
-        "esfimg.com",
-        "dichan.com"
+        "91leju.com.cn"
       ]
     }
   ],

@@ -2,28 +2,28 @@
   "rules": [
     {
       "domain_suffix": [
-        "prepsure.com",
+        "indiancolleges.com",
         "bollywoodlife.com",
-        "zeenews.com",
-        "earngeek.com",
+        "wionews.com",
         "cricketcountry.com",
         "careerfundas.com",
-        "thehealthsite.com",
-        "oncars.in",
-        "ekhindi.com",
-        "yo1health.com",
-        "zeenews-fonts.s3.amazonaws.com",
-        "ind.sh",
-        "indiancolleges.com",
-        "zeebiz.com",
-        "zeeentertainment.com",
         "zee.com",
+        "zeenews.com",
         "india.com",
+        "thehealthsite.com",
+        "dnaindia.com",
+        "zeebiz.com",
+        "ekhindi.com",
         "itripto.com",
         "bgr.in",
         "dnai.in",
-        "dnaindia.com",
-        "wionews.com"
+        "prepsure.com",
+        "zeeentertainment.com",
+        "zeenews-fonts.s3.amazonaws.com",
+        "yo1health.com",
+        "earngeek.com",
+        "ind.sh",
+        "oncars.in"
       ]
     }
   ],

@@ -2,9 +2,9 @@
   "rules": [
     {
       "domain_suffix": [
-        "npmjs.com",
+        "npm.community",
         "npmjs.org",
-        "npm.community"
+        "npmjs.com"
       ]
     }
   ],

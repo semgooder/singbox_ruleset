@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "bootcss.com",
         "phpcomposer.com",
+        "bootcss.com",
         "bootcdn.cn"
       ]
     }

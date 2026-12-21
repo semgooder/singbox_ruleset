@@ -7,18 +7,18 @@
         "ai.google.dev"
       ],
       "domain_keyword": [
-        "colab",
         "generativelanguage",
-        "developerprofiles"
+        "developerprofiles",
+        "colab"
       ],
       "domain_suffix": [
-        "deepmind.google",
-        "gemini.google.com",
-        "proactivebackend-pa.googleapis.com",
-        "generativeai.google",
         "deepmind.com",
+        "gemini.google.com",
+        "bard.google.com",
+        "proactivebackend-pa.googleapis.com",
         "apis.google.com",
-        "bard.google.com"
+        "generativeai.google",
+        "deepmind.google"
       ]
     }
   ],

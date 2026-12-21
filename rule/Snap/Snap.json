@@ -3,11 +3,11 @@
     {
       "domain_suffix": [
         "sc-cdn.net",
-        "snap-dev.net",
+        "snapkit.co",
         "snap.com",
-        "snapads.com",
         "snapchat.com",
-        "snapkit.co"
+        "snapads.com",
+        "snap-dev.net"
       ]
     }
   ],

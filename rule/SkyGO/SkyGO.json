@@ -2,26 +2,26 @@
   "rules": [
     {
       "domain": [
+        "7d1732c7c34624df5f1270e29cf8d1ea78695fd5.cws.conviva.com",
         "sky.com.ssl.d1.sc.omtrdc.net",
-        "clientstream.launchdarkly.com",
-        "7d1732c7c34624df5f1270e29cf8d1ea78695fd5.cws.conviva.com"
+        "clientstream.launchdarkly.com"
       ],
       "domain_keyword": [
-        "bskyb",
         "skygo",
+        "bskyb",
         "skyliveuk"
       ],
       "domain_suffix": [
-        "skygo.co.nz",
-        "xcal.tv",
-        "2cnt.net",
-        "skyanywhere.com",
-        "skysports.com",
         "skycdp.com",
         "xmidt-eu.comcast.net",
+        "sky.com",
+        "skysports.com",
+        "skyanywhere.com",
+        "2cnt.net",
         "eu.ems.eos.comcast.com",
-        "epgsky.com",
-        "sky.com"
+        "skygo.co.nz",
+        "xcal.tv",
+        "epgsky.com"
       ]
     }
   ],

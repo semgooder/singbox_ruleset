@@ -2,22 +2,22 @@
   "rules": [
     {
       "domain_suffix": [
-        "sqpx.org",
-        "wsglw.com",
-        "henancme.net",
-        "robot301.net",
-        "gov.cn",
-        "91huayi.net",
-        "roboticsurg301.net",
-        "scncrc.com",
-        "91huayi.com",
-        "91huayi.cn",
-        "huayiyuan.com",
-        "huayiweibo.com",
-        "shiyanma.org.cn",
         "huayi.cn",
+        "huayiweibo.com",
+        "wsglw.net",
+        "scncrc.com",
+        "wsglw.com",
+        "huayiyuan.com",
+        "91huayi.net",
+        "91huayi.com",
+        "roboticsurg301.net",
+        "shiyanma.org.cn",
+        "91huayi.cn",
+        "robot301.net",
         "heart301.cn",
-        "wsglw.net"
+        "gov.cn",
+        "henancme.net",
+        "sqpx.org"
       ]
     }
   ],

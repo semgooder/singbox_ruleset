@@ -5,13 +5,13 @@
         "speedtest"
       ],
       "domain_suffix": [
-        "speed.dler.io",
         "fast.com",
-        "speedtestcustom.com",
+        "ooklaserver.net",
         "speedtest.net",
         "speedtest.co",
-        "speed.cloudflare.com",
-        "ooklaserver.net"
+        "speedtestcustom.com",
+        "speed.dler.io",
+        "speed.cloudflare.com"
       ]
     }
   ],

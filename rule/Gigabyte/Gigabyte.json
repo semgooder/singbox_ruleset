@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "gigabyte2.azureedge.net",
-        "gigabyte.com",
-        "aorus.com",
-        "gigabyte.cn",
-        "aoruszone.cn",
         "sa78gs.wpc.edgecastcdn.net",
-        "sni1dcb6gl.wpc.edgecastcdn.net"
+        "sni1dcb6gl.wpc.edgecastcdn.net",
+        "gigabyte.com",
+        "aoruszone.cn",
+        "gigabyte2.azureedge.net",
+        "aorus.com",
+        "gigabyte.cn"
       ]
     }
   ],

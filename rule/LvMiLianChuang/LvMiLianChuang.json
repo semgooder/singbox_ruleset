@@ -2,12 +2,12 @@
   "rules": [
     {
       "domain_suffix": [
-        "aqara.com",
         "aqara.cn",
+        "lumiunited.cn",
+        "lumiunited.com",
         "aqara.com.cn",
         "lumiunited.com.cn",
-        "lumiunited.com",
-        "lumiunited.cn"
+        "aqara.com"
       ]
     }
   ],

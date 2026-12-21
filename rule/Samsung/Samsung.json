@@ -2,19 +2,19 @@
   "rules": [
     {
       "domain_suffix": [
-        "samsungapps.com",
-        "samsungdm.com",
-        "knoxemm.com",
-        "anrdoezrs.net",
         "galaxyappstore.com",
-        "galaxymobile.jp",
-        "samsungeshop.com.cn",
-        "samsungqbe.com",
-        "samsungcloud.com",
         "samsung.com",
+        "galaxymobile.jp",
+        "samsungcloud.com",
+        "anrdoezrs.net",
+        "knoxemm.com",
+        "samsungapps.com",
+        "game-platform.net",
+        "samsungdm.com",
         "samsunggalaxyfriends.com",
+        "samsungeshop.com.cn",
         "samsungknox.com",
-        "game-platform.net"
+        "samsungqbe.com"
       ]
     }
   ],

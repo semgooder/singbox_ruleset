@@ -5,12 +5,12 @@
         "bahamut.akamaized.net"
       ],
       "domain_suffix": [
-        "hinet.net",
-        "viblast.com",
         "bahamut.com.tw",
-        "gamer.com.tw",
+        "hinet.net",
         "gvt1.com",
-        "digicert.com"
+        "viblast.com",
+        "digicert.com",
+        "gamer.com.tw"
       ]
     }
   ],

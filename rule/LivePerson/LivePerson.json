@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "lpsnmedia.net",
         "liveperson.com",
+        "lpsnmedia.net",
         "liveperson.net"
       ]
     }

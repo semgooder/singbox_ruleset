@@ -2,11 +2,11 @@
   "rules": [
     {
       "domain_suffix": [
-        "bubuying.net",
-        "mdvdns.com",
-        "kuaishuru.net",
         "mvad.com",
-        "mediav.com"
+        "mediav.com",
+        "kuaishuru.net",
+        "bubuying.net",
+        "mdvdns.com"
       ]
     }
   ],
