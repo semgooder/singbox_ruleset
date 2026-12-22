@@ -2,22 +2,22 @@
   "rules": [
     {
       "domain_suffix": [
-        "vhx.tv",
-        "vhxqa1.com",
-        "vhxqa2.com",
-        "vimeoondemand.com",
-        "vimeogoods.com",
-        "vimeo.fr",
-        "livestream.com",
-        "vimeo-staging2.com",
-        "vhxqa4.com",
-        "vimeo.com",
-        "vimeo-staging.com",
-        "vimeocdn.com",
         "vhxqa3.com",
+        "vimeo-staging.com",
+        "vimeogoods.com",
+        "vhx.tv",
         "vimeobusiness.com",
+        "livestream.com",
+        "vimeocdn.com",
         "vhxqa6.com",
-        "vimeostatus.com"
+        "vimeo-staging2.com",
+        "vimeostatus.com",
+        "vimeoondemand.com",
+        "vhxqa1.com",
+        "vimeo.com",
+        "vimeo.fr",
+        "vhxqa4.com",
+        "vhxqa2.com"
       ]
     }
   ],

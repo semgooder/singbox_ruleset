@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "p-cdn.us",
         "sndcdn.com",
+        "p-cdn.us",
         "soundcloud.com"
       ]
     }

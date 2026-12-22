@@ -2,23 +2,23 @@
   "rules": [
     {
       "domain_suffix": [
-        "4irc.com",
-        "gotgeeks.com",
-        "slyip.com",
-        "effers.com",
-        "flnet.org",
-        "scieron.com",
-        "dtdns.com",
-        "b0ne.com",
-        "etowns.net",
-        "slyip.net",
-        "suroot.com",
-        "chatnook.com",
         "3d-game.com",
+        "b0ne.com",
+        "etowns.org",
+        "slyip.com",
+        "slyip.net",
+        "etowns.net",
+        "scieron.com",
+        "effers.com",
         "deaftone.com",
-        "darktech.org",
+        "flnet.org",
+        "dtdns.com",
         "dtdns.net",
-        "etowns.org"
+        "gotgeeks.com",
+        "darktech.org",
+        "4irc.com",
+        "suroot.com",
+        "chatnook.com"
       ]
     }
   ],

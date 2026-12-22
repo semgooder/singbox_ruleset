@@ -3,8 +3,8 @@
     {
       "domain": [
         "makersuite.google.com",
-        "alkalimakersuite-pa.clients6.google.com",
-        "ai.google.dev"
+        "ai.google.dev",
+        "alkalimakersuite-pa.clients6.google.com"
       ],
       "domain_keyword": [
         "generativelanguage",
@@ -12,12 +12,12 @@
         "colab"
       ],
       "domain_suffix": [
-        "deepmind.com",
-        "gemini.google.com",
-        "bard.google.com",
         "proactivebackend-pa.googleapis.com",
-        "apis.google.com",
+        "deepmind.com",
         "generativeai.google",
+        "bard.google.com",
+        "apis.google.com",
+        "gemini.google.com",
         "deepmind.google"
       ]
     }

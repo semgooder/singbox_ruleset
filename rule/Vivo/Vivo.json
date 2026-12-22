@@ -2,20 +2,20 @@
   "rules": [
     {
       "domain_suffix": [
-        "bbktel.com.cn",
-        "gdbbk.com",
-        "bbk.com",
-        "iqoo.com",
-        "vivo.com.cn",
-        "vivo.xyz",
         "vmic.xyz",
+        "vivo.xyz",
+        "gdbbk.com",
+        "vivo.cn",
+        "vivo.com",
         "vsearch.club",
         "vivotc.com",
-        "funtouchos.com",
+        "bbktel.com.cn",
+        "vivo.com.cn",
+        "bbk.com",
         "vivoglobal.com",
-        "vivo.cn",
         "vivosjpt.com",
-        "vivo.com"
+        "funtouchos.com",
+        "iqoo.com"
       ]
     }
   ],

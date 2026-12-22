@@ -3,18 +3,18 @@
     {
       "domain": [
         "espn.api.edge.bamgrid.com",
-        "espn.hb.omtrdc.net",
-        "espndotcom.tt.omtrdc.net"
+        "espndotcom.tt.omtrdc.net",
+        "espn.hb.omtrdc.net"
       ],
       "domain_suffix": [
-        "dtci.technology",
-        "espn.com",
-        "dtci.co",
-        "espnqa.com",
-        "espn.net",
         "espncdn.com",
+        "espn.net",
+        "dtci.technology",
+        "dtci.co",
+        "espn.co.uk",
+        "espnqa.com",
         "watchespn.com",
-        "espn.co.uk"
+        "espn.com"
       ]
     }
   ],

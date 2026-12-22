@@ -2,15 +2,15 @@
   "rules": [
     {
       "domain_suffix": [
-        "adbxb.cn",
-        "oupeng.net.cn",
-        "adbxb.com",
-        "opthink.cn",
-        "oupengcloud.cn",
+        "oupeng9.com",
         "oupengcloud.net",
+        "adbxb.com",
+        "oupeng.net.cn",
+        "opthink.cn",
         "oupeng.com",
+        "adbxb.cn",
         "opfed.com",
-        "oupeng9.com"
+        "oupengcloud.cn"
       ]
     }
   ],

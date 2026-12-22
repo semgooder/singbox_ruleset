@@ -6,9 +6,9 @@
         "edge.cwtv-vod-ext.top.comcast.net"
       ],
       "domain_suffix": [
-        "cwseed.com",
         "cwtv.com",
-        "thecwvideo.com"
+        "thecwvideo.com",
+        "cwseed.com"
       ]
     },
     {

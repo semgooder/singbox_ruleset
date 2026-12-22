@@ -2,18 +2,18 @@
   "rules": [
     {
       "domain_suffix": [
-        "anybox.com",
+        "kubesphere.com.cn",
+        "qingcloud.com.cn",
+        "qingstor.com",
         "routewize.com",
         "qingcloud.cn",
         "yunify.com",
-        "qingcloud.com.cn",
         "frontwize.com",
-        "qingstor.com",
+        "anybox.com",
+        "qingcache.com",
         "quanxiangyun.com",
-        "qingcloud.com",
         "qingstorage.com",
-        "kubesphere.com.cn",
-        "qingcache.com"
+        "qingcloud.com"
       ]
     }
   ],

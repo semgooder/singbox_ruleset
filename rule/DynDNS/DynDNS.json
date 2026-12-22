@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "dyn.com",
         "from-sd.com",
-        "blogdns.org",
+        "dyn.com",
         "dyndns-ip.com",
         "from-pr.com",
         "dyndns-pics.com",
         "is-a-hunter.com",
+        "blogdns.org",
         "dyndns.org"
       ]
     }

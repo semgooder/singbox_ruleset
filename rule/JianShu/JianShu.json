@@ -3,10 +3,10 @@
     {
       "domain_suffix": [
         "jianshu.io",
-        "baijii.com",
         "jianshu.com",
         "shengmingfa.com",
-        "jianshuapi.com"
+        "jianshuapi.com",
+        "baijii.com"
       ]
     }
   ],

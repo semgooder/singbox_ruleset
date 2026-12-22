@@ -2,14 +2,14 @@
   "rules": [
     {
       "domain_suffix": [
-        "twemoji.maxcdn.com",
-        "m-content-viki.s.llnwi.net",
-        "vikiplatform.com",
-        "viki.net",
-        "viki.com",
         "viki.io",
+        "viki.com",
+        "viki.net",
+        "vikidash.akamaized.net",
+        "vikiplatform.com",
         "kalhlspd-a.akamaihd.net",
-        "vikidash.akamaized.net"
+        "m-content-viki.s.llnwi.net",
+        "twemoji.maxcdn.com"
       ]
     }
   ],

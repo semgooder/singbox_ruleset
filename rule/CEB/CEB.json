@@ -2,21 +2,21 @@
   "rules": [
     {
       "domain_suffix": [
-        "ebscn-am.com",
         "ebchina.com",
         "cebbank.com",
-        "secec.com",
-        "ebf.com.cn",
-        "ceblease.com",
-        "ebfcn.com",
         "ebchinaintl.com",
         "ebscn.com",
+        "ebasset.com",
+        "ceblease.com",
+        "secec.com",
         "ebtrust.com",
-        "sunlife-everbright.com",
-        "ebfortune.com",
+        "ebscn-am.com",
         "eb-ind.com",
         "everbright.com",
-        "ebasset.com"
+        "sunlife-everbright.com",
+        "ebfcn.com",
+        "ebf.com.cn",
+        "ebfortune.com"
       ]
     }
   ],

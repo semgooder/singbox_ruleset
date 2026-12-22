@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "imgsmail.ru",
         "mycdn.me",
+        "imgsmail.ru",
         "mail.ru"
       ]
     }
