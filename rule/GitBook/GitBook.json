@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "gitbook.com",
         "gitbook.io",
+        "gitbook.com",
         "gitbook.zendesk.com"
       ]
     }

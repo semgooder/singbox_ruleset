@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "multiplay.cn",
-        "unity3dusercontent.com",
         "unity.cn",
-        "unityedu.cn",
-        "unitychina.cn",
         "unityedu.com.cn",
+        "unity3dusercontent.com",
         "unity.com",
+        "unityedu.cn",
+        "multiplay.cn",
+        "unitychina.cn",
         "unity3d.com",
         "unityedu.com"
       ]

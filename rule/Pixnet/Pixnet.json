@@ -3,14 +3,14 @@
     {
       "domain_suffix": [
         "pixplug.in",
-        "pixanalytics.com",
-        "pimg.tw",
-        "pixnet.tw",
-        "pixfs.net",
-        "pixnet.pro",
-        "pixnet.cc",
         "pixinsight.com.tw",
-        "pixnet.net"
+        "pixanalytics.com",
+        "pixnet.cc",
+        "pixnet.net",
+        "pixnet.tw",
+        "pixnet.pro",
+        "pimg.tw",
+        "pixfs.net"
       ]
     }
   ],

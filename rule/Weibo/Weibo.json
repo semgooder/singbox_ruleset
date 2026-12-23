@@ -5,8 +5,8 @@
         "weibo"
       ],
       "domain_suffix": [
-        "weibo.cn",
         "weibocdn.com",
+        "weibo.cn",
         "weibo.com"
       ]
     }

@@ -2,14 +2,14 @@
   "rules": [
     {
       "domain_suffix": [
+        "qcers.com",
         "xcxwo.com",
+        "pgyer.cc",
+        "tracup.com",
+        "pgyer.im",
         "testin.im",
         "qcers.net",
-        "pgyer.cc",
-        "pgyer.com",
-        "tracup.com",
-        "qcers.com",
-        "pgyer.im"
+        "pgyer.com"
       ]
     }
   ],

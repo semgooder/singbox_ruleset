@@ -2,21 +2,21 @@
   "rules": [
     {
       "domain_suffix": [
-        "avatargarenanow-a.akamaihd.net",
-        "garena.vn",
-        "garena.live",
-        "garena.ph",
-        "garena.co.id",
-        "garena.sg",
-        "cdngarenanow-a.akamaihd.net",
-        "garena.co.th",
         "garena.my",
-        "garena.tw",
+        "garena.co.th",
+        "garena.co.id",
+        "garena.vn",
         "garenanow.com",
         "garena.com",
-        "garena.tv",
+        "garena.ph",
+        "garena.sg",
+        "avatargarenanow-a.akamaihd.net",
+        "garena.live",
         "dlmobilegarena-a.akamaihd.net",
-        "seagroup.com"
+        "garena.tw",
+        "cdngarenanow-a.akamaihd.net",
+        "seagroup.com",
+        "garena.tv"
       ]
     }
   ],

@@ -2,24 +2,24 @@
   "rules": [
     {
       "domain_suffix": [
-        "huffingtonpost.it",
-        "huffingtonpost.ca",
-        "huffingtonpost.fr",
-        "huffingtonpost.co.uk",
-        "huffingtonpost.de",
-        "huffingtonpost.es",
         "huffpost.com",
-        "huffingtonpost.com.mx",
-        "huffingtonpost.co.za",
-        "huffingtonpost.jp",
-        "huffingtonpost.kr",
-        "huffpostarabi.com",
-        "huffingtonpost.gr",
-        "huffpostmaghreb.com",
-        "huffingtonpost.com.au",
-        "huffpostbrasil.com",
         "huffingtonpost.in",
-        "huffingtonpost.com"
+        "huffpostmaghreb.com",
+        "huffingtonpost.com.mx",
+        "huffingtonpost.jp",
+        "huffingtonpost.com",
+        "huffingtonpost.de",
+        "huffingtonpost.co.uk",
+        "huffingtonpost.fr",
+        "huffingtonpost.es",
+        "huffingtonpost.it",
+        "huffpostbrasil.com",
+        "huffingtonpost.co.za",
+        "huffingtonpost.com.au",
+        "huffingtonpost.ca",
+        "huffingtonpost.gr",
+        "huffingtonpost.kr",
+        "huffpostarabi.com"
       ]
     }
   ],

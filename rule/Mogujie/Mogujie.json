@@ -2,16 +2,16 @@
   "rules": [
     {
       "domain_suffix": [
-        "xdgogogo.com",
-        "juangua.com",
-        "styledata.cn",
+        "uniny.com",
         "mogucdn.com",
         "mogu.com",
-        "meili-inc.com",
-        "linkeye.net",
         "mogujielive.com",
-        "uniny.com",
-        "mogujie.com"
+        "juangua.com",
+        "meili-inc.com",
+        "xdgogogo.com",
+        "linkeye.net",
+        "mogujie.com",
+        "styledata.cn"
       ]
     }
   ],

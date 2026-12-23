@@ -2,20 +2,20 @@
   "rules": [
     {
       "domain_suffix": [
-        "xiaoka.tv",
         "miaokan.com",
-        "vplayer.net",
-        "miaopai.com",
-        "vitamio.tv",
-        "vitamio.net",
         "weishipin.com",
-        "xiaokaxiu.com",
-        "iyuezhang.net",
-        "vitamio.org",
-        "yixia.com",
         "vbbobo.com",
+        "huangka.com",
+        "vitamio.net",
         "yixiatong.com",
-        "huangka.com"
+        "iyuezhang.net",
+        "vplayer.net",
+        "yixia.com",
+        "vitamio.tv",
+        "xiaokaxiu.com",
+        "vitamio.org",
+        "miaopai.com",
+        "xiaoka.tv"
       ]
     }
   ],

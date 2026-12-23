@@ -2,14 +2,14 @@
   "rules": [
     {
       "domain_suffix": [
-        "stormshow.cn",
-        "bfshow.cn",
-        "baofeng.mobi",
-        "baofeng.com",
         "baofeng.net",
-        "bfimg.com",
         "bjtndao.org",
-        "baofengtv.com"
+        "bfshow.cn",
+        "stormshow.cn",
+        "baofeng.com",
+        "bfimg.com",
+        "baofengtv.com",
+        "baofeng.mobi"
       ]
     }
   ],

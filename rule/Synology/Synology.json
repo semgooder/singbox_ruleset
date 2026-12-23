@@ -8,23 +8,23 @@
         "synology"
       ],
       "domain_suffix": [
-        "dsmunas.net",
-        "synology.cn",
-        "synology.me",
+        "dsmunas.com",
         "synology.com",
-        "myds.com",
+        "dscloud.biz",
         "i234.me",
-        "familyds.org",
-        "dscloud.mobi",
+        "synodns.com",
         "quickconnect.to",
-        "diskstation.me",
+        "dsmunas.net",
         "dscloud.me",
         "familyds.com",
-        "synodns.com",
+        "myds.com",
+        "synology.me",
         "familyds.net",
-        "dsmunas.com",
-        "dsmunas.org",
-        "dscloud.biz"
+        "synology.cn",
+        "diskstation.me",
+        "familyds.org",
+        "dscloud.mobi",
+        "dsmunas.org"
       ]
     }
   ],

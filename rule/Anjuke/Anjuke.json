@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "ajkinclude.com",
-        "anjuke.com",
-        "jikejia.cn",
-        "aifcdn.com",
         "anjuke.cn",
-        "aifang.com",
-        "anjukestatic.com"
+        "aifcdn.com",
+        "jikejia.cn",
+        "anjuke.com",
+        "ajkinclude.com",
+        "anjukestatic.com",
+        "aifang.com"
       ]
     }
   ],

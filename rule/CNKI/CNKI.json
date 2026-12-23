@@ -2,23 +2,23 @@
   "rules": [
     {
       "domain_suffix": [
+        "wuxizazhi.com.cn",
+        "bbf.org.cn",
+        "chndoi.cn",
+        "cnkidoi.net",
+        "wuxizazhi.cn",
+        "wuxizazhi.net.cn",
+        "bjsbnet.com",
         "cnkidoi.org",
         "wuxizazhi.com",
-        "wuxizazhi.cn",
-        "wuxizazhi.com.cn",
-        "cnkidoi.com",
         "wuxizazhi.net",
-        "bbf.org.cn",
+        "cnkidoi.com",
         "chndoi.com",
-        "bjsbnet.com",
-        "chndoi.net",
-        "cnki.net",
         "cnkidoi.cn",
-        "cnkidoi.net",
+        "chndoi.net",
+        "chndoi.com.cn",
         "chndoi.org",
-        "wuxizazhi.net.cn",
-        "chndoi.cn",
-        "chndoi.com.cn"
+        "cnki.net"
       ]
     }
   ],

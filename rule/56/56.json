@@ -2,16 +2,16 @@
   "rules": [
     {
       "domain_suffix": [
-        "qianfan.tv",
-        "v-56.com",
-        "vicovico.com",
-        "56imgs.com",
-        "somama.com",
         "56img.com",
-        "icanvideo.com",
-        "qf.com.cn",
         "56.com",
-        "icaneasy.com"
+        "icanvideo.com",
+        "56imgs.com",
+        "v-56.com",
+        "icaneasy.com",
+        "qianfan.tv",
+        "vicovico.com",
+        "somama.com",
+        "qf.com.cn"
       ]
     }
   ],

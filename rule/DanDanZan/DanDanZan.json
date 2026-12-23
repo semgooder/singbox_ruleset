@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "baduziyuan.com",
-        "com-hs-hkdy.com",
-        "czybjz.com",
         "kuyunbo.club",
-        "fjhps.com",
         "dandanzan.com",
-        "343480.com"
+        "343480.com",
+        "czybjz.com",
+        "com-hs-hkdy.com",
+        "baduziyuan.com",
+        "fjhps.com"
       ]
     }
   ],
