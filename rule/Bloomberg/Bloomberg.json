@@ -2,28 +2,28 @@
   "rules": [
     {
       "domain_suffix": [
+        "bloomberg.co.kr",
+        "bloombergapps.com",
+        "bloomberg.fm",
+        "blpprofessional.com",
+        "bloomberg.com.br",
+        "londonmithraeum.com",
+        "businessweekmag.com",
+        "bloomberg.tv",
+        "bwbx.io",
         "quicktake.video",
         "gotraffic.net",
-        "bloombergarcade.com",
-        "businessweek.com",
         "bloombergbeta.com",
-        "tictoc.video",
-        "techatbloomberg.com",
-        "bloomberg.com.br",
-        "bloomberg.tv",
-        "blpprofessional.com",
-        "londonmithraeum.com",
         "bnef.com",
-        "bmia.org",
         "citylab.com",
-        "bloomberg.com",
         "newenergyfinance.com",
-        "bloombergapps.com",
         "neweconomyforum.com",
-        "bloomberg.co.kr",
-        "businessweekmag.com",
-        "bwbx.io",
-        "bloomberg.fm"
+        "businessweek.com",
+        "bloomberg.com",
+        "bmia.org",
+        "techatbloomberg.com",
+        "tictoc.video",
+        "bloombergarcade.com"
       ]
     }
   ],

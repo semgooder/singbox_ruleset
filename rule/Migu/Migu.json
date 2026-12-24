@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "migu.cn",
         "miguvideo.com",
+        "migu.cn",
         "cmvideo.cn"
       ]
     }

@@ -2,17 +2,17 @@
   "rules": [
     {
       "domain_suffix": [
-        "juchang.cn",
+        "ku6cdn.com",
         "feedsp.com",
+        "ku6.cn",
         "ku6.com",
         "ku6.net",
+        "juchang.cn",
+        "ku6img.com",
         "ku6vms.com",
-        "weiguan.com",
-        "ku6.cn",
-        "juchang.com.cn",
-        "ku6cdn.com",
         "ku6.com.cn",
-        "ku6img.com"
+        "juchang.com.cn",
+        "weiguan.com"
       ]
     }
   ],

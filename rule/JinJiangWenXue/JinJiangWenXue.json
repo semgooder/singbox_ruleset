@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "chaba123.com",
-        "jjwxc.cn",
-        "jjwxc.net",
         "jjycw.net",
         "jjwxc.org",
+        "chaba123.com",
+        "jjwxc.net",
         "robook.com",
-        "jjwxc.com"
+        "jjwxc.com",
+        "jjwxc.cn"
       ]
     },
     {

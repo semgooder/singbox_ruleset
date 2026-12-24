@@ -7,10 +7,10 @@
         "d2wy8f7a9ursnm.cloudfront.net"
       ],
       "domain_suffix": [
-        "docker.com",
-        "docker.io",
+        "compose-spec.io",
         "dockerhub.com",
-        "compose-spec.io"
+        "docker.com",
+        "docker.io"
       ]
     }
   ],

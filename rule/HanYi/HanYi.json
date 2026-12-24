@@ -2,17 +2,17 @@
   "rules": [
     {
       "domain": [
-        "hellofontpreview.oss-cn-beijing.aliyuncs.com",
-        "hellowebfonts.oss-cn-beijing.aliyuncs.com"
+        "hellowebfonts.oss-cn-beijing.aliyuncs.com",
+        "hellofontpreview.oss-cn-beijing.aliyuncs.com"
       ],
       "domain_suffix": [
-        "ifont.cn",
         "fontstar.com.cn",
-        "hanyi.com.cn",
-        "joytype.com",
-        "hanyi.com",
         "hellowebfont.com",
-        "fontstudio.cn"
+        "ifont.cn",
+        "joytype.com",
+        "fontstudio.cn",
+        "hanyi.com",
+        "hanyi.com.cn"
       ]
     }
   ],

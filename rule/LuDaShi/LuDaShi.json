@@ -2,23 +2,23 @@
   "rules": [
     {
       "domain_suffix": [
-        "ludashi.com",
-        "kejids.cn",
-        "taojike.cn",
         "ludashi.cn",
-        "youhua.com",
-        "easyclean.fun",
-        "birdpaper.cn",
-        "dualspace.com",
-        "monidashi.com.cn",
-        "ludan.cn",
+        "ludashi.com",
         "superlitetech.com",
-        "xiaoluyouxuan.com",
-        "monidashi.cn",
-        "kejids.com",
+        "ludan.cn",
+        "kejids.cn",
+        "easyclean.fun",
+        "dualspace.com",
         "xiaoluhaohuo.com",
+        "birdpaper.cn",
+        "dualspacetech.com",
+        "kejids.com",
+        "monidashi.com.cn",
         "xiaoluerhuo.com",
-        "dualspacetech.com"
+        "xiaoluyouxuan.com",
+        "youhua.com",
+        "monidashi.cn",
+        "taojike.cn"
       ]
     }
   ],

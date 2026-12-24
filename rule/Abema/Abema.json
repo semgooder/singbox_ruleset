@@ -2,28 +2,28 @@
   "rules": [
     {
       "domain": [
-        "ds-vod-abematv.akamaized.net",
-        "linear-abematv.akamaized.net",
-        "vod-abematv.akamaized.net",
         "abematv.akamaized.net",
-        "ds-linear-abematv.akamaized.net"
+        "ds-vod-abematv.akamaized.net",
+        "vod-abematv.akamaized.net",
+        "ds-linear-abematv.akamaized.net",
+        "linear-abematv.akamaized.net"
       ],
       "domain_suffix": [
-        "amebame.com",
-        "abema.io",
-        "bucketeer.jp",
         "adx.promo",
-        "amebaownd.com",
-        "hayabusa.media",
-        "amebaowndme.com",
-        "hayabusa.io",
-        "ameba.jp",
-        "dokusho-ojikan.jp",
-        "abema-tv.com",
         "hayabusa.dev",
+        "abema-tv.com",
+        "bucketeer.jp",
+        "hayabusa.media",
+        "ameba.jp",
         "abema.tv",
+        "amebaownd.com",
+        "ameblo.jp",
+        "amebaowndme.com",
+        "dokusho-ojikan.jp",
         "winticket.jp",
-        "ameblo.jp"
+        "abema.io",
+        "amebame.com",
+        "hayabusa.io"
       ]
     }
   ],

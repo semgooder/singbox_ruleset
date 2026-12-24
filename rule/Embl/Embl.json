@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "emblstatic.net",
         "embl-hamburg.de",
-        "embl.org",
         "embl.de",
         "ebi.ac.uk",
         "embl.fr",
-        "embl.it"
+        "embl.it",
+        "emblstatic.net",
+        "embl.org"
       ]
     }
   ],

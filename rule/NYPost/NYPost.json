@@ -2,9 +2,9 @@
   "rules": [
     {
       "domain_suffix": [
-        "nypost.help",
         "nypostreprints.com",
-        "nypost.com"
+        "nypost.com",
+        "nypost.help"
       ]
     }
   ],

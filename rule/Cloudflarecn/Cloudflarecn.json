@@ -4,17 +4,17 @@
       "domain_suffix": [
         "cf-ns.tech",
         "cloudflareprod.com",
-        "cf-ns.site",
-        "cf-ns.com",
-        "cf-ns.net",
-        "cftest5.cn",
-        "cloudflarestaging.com",
         "cftest6.cn",
-        "cloudflareinsights-cn.com",
-        "cloudflare-cn.com",
         "cftest8.com",
+        "cloudflarestaging.com",
         "cloudflarecn.net",
+        "cf-ns.net",
+        "cf-ns.com",
+        "cloudflare-cn.com",
         "cloudflarestoragegw.com",
+        "cloudflareinsights-cn.com",
+        "cftest5.cn",
+        "cf-ns.site",
         "cftest7.com"
       ]
     }

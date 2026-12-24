@@ -2,26 +2,26 @@
   "rules": [
     {
       "domain_suffix": [
-        "sf-cityrush.com",
-        "sf-jf.com",
-        "sf-tech.com.cn",
-        "sf-saas.com",
-        "sfair.com",
-        "sf-airlines.com",
-        "sf-saas.com.cn",
-        "fslinker.com",
-        "sfcar.hk",
-        "sf-intra-city.com",
-        "feng1.com",
-        "sfbuy.com",
-        "sf-financial.com",
-        "sffix.cn",
-        "rongechain.com",
         "sf.cn",
-        "sf-saas.cn",
+        "sffix.cn",
+        "sf-intra-city.com",
         "hbjia.net",
+        "sf-jf.com",
+        "sf-saas.com",
+        "fslinker.com",
+        "sfgy.org",
+        "sfbuy.com",
+        "sf-tech.com.cn",
+        "sfcar.hk",
         "sf-express.com",
-        "sfgy.org"
+        "rongechain.com",
+        "sf-saas.com.cn",
+        "feng1.com",
+        "sfair.com",
+        "sf-saas.cn",
+        "sf-airlines.com",
+        "sf-cityrush.com",
+        "sf-financial.com"
       ]
     }
   ],

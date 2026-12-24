@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "dood.so",
         "doodcdn.com",
+        "dood.so",
         "dood.video"
       ]
     }

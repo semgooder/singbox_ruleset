@@ -2,28 +2,28 @@
   "rules": [
     {
       "domain_suffix": [
-        "csdn.com",
+        "codechina.net",
         "gitcode.com",
-        "tinymind.com",
-        "gitcode.net",
-        "iteye.com",
-        "linuxpower.com.cn",
         "topcto50.com",
-        "csdn.net.cn",
+        "programmer.com.cn",
+        "powerlinux.com.cn",
         "kaifayun.com",
-        "gitbook.cn",
+        "csdn.net.cn",
+        "csdn.com",
         "gitchat.cn",
-        "qualcomm-challenge.com",
-        "csdnimg.cn",
+        "iteye.com",
+        "programmer.net.cn",
+        "linuxpower.com.cn",
+        "tinymind.cn",
+        "csto.com",
         "csdn.net",
         "datasea.cn",
-        "csto.com",
-        "codechina.net",
         "tinymind.com.cn",
-        "powerlinux.com.cn",
-        "programmer.net.cn",
-        "tinymind.cn",
-        "programmer.com.cn"
+        "tinymind.com",
+        "gitbook.cn",
+        "qualcomm-challenge.com",
+        "csdnimg.cn",
+        "gitcode.net"
       ]
     }
   ],

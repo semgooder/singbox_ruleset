@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "xiaohongshu.com",
         "xhscdn.com",
+        "xiaohongshu.com",
         "fengkongcloud.com",
         "xhscdn.net"
       ]
