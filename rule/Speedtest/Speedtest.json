@@ -6,12 +6,12 @@
       ],
       "domain_suffix": [
         "speedtestcustom.com",
-        "speedtest.co",
-        "speedtest.net",
-        "fast.com",
-        "ooklaserver.net",
         "speed.dler.io",
-        "speed.cloudflare.com"
+        "speedtest.net",
+        "ooklaserver.net",
+        "speed.cloudflare.com",
+        "fast.com",
+        "speedtest.co"
       ]
     }
   ],

@@ -2,17 +2,17 @@
   "rules": [
     {
       "domain_suffix": [
-        "danjuanapp.com",
-        "snowballsecurities.com",
-        "danjuanfunds.com",
+        "imedao.com",
         "iganggu.com",
         "aiganggu.com",
-        "ncfjj.com",
-        "imeigu.cn",
-        "imeigu.com.cn",
+        "danjuanapp.com",
         "xueqiu.com",
-        "snowballfinance.com",
-        "imedao.com"
+        "imeigu.cn",
+        "snowballsecurities.com",
+        "danjuanfunds.com",
+        "imeigu.com.cn",
+        "ncfjj.com",
+        "snowballfinance.com"
       ]
     }
   ],

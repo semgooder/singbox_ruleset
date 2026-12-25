@@ -2,20 +2,20 @@
   "rules": [
     {
       "domain_suffix": [
-        "cf-ns.tech",
-        "cloudflareprod.com",
         "cftest6.cn",
-        "cftest8.com",
-        "cloudflarestaging.com",
-        "cloudflarecn.net",
-        "cf-ns.net",
-        "cf-ns.com",
-        "cloudflare-cn.com",
-        "cloudflarestoragegw.com",
-        "cloudflareinsights-cn.com",
-        "cftest5.cn",
         "cf-ns.site",
-        "cftest7.com"
+        "cloudflareinsights-cn.com",
+        "cloudflarestaging.com",
+        "cloudflareprod.com",
+        "cftest5.cn",
+        "cf-ns.tech",
+        "cloudflarecn.net",
+        "cf-ns.com",
+        "cf-ns.net",
+        "cloudflare-cn.com",
+        "cftest7.com",
+        "cloudflarestoragegw.com",
+        "cftest8.com"
       ]
     }
   ],

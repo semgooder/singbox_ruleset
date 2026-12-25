@@ -2,11 +2,11 @@
   "rules": [
     {
       "domain": [
-        "itvpnp.live.ott.irdeto.com",
-        "itvpnpmobile-a.akamaihd.net",
         "vod-thumb-ww-live.akamaized.net",
-        "vs-cmaf-pushb-ww-live.akamaized.net",
         "vod-dash-ww-live.akamaized.net",
+        "vs-cmaf-pushb-ww-live.akamaized.net",
+        "itvpnpmobile-a.akamaihd.net",
+        "itvpnp.live.ott.irdeto.com",
         "itvpnp.stage.ott.irdeto.com"
       ],
       "domain_keyword": [
@@ -14,28 +14,28 @@
         "uk-live"
       ],
       "domain_suffix": [
-        "bbci.co.uk",
-        "bbci.co",
-        "bbc-reporting-api.app",
+        "bbc.in",
         "bbc.co",
+        "bb-static.com",
+        "bbc.com",
+        "bbcverticals.com",
+        "massive-itv.com",
+        "c4assets.com",
+        "bbc.net.uk",
+        "bidi.net.uk",
+        "britbox.com",
+        "bbci.co.uk",
+        "bbc.co.uk",
+        "itvstatic.com",
+        "bbcmedia.co.uk",
+        "bbc",
+        "bbci.co",
+        "britbox.co.uk",
+        "bbc-reporting-api.app",
+        "itv.com",
         "bbcpersian.com",
         "channel4.com",
-        "bbcverticals.com",
-        "bbc.com",
-        "britbox.co.uk",
-        "bbcchinese.com",
-        "c4assets.com",
-        "britbox.com",
-        "bidi.net.uk",
-        "itv.com",
-        "bbc.in",
-        "bbc.co.uk",
-        "bbc.net.uk",
-        "bbc",
-        "bbcmedia.co.uk",
-        "massive-itv.com",
-        "itvstatic.com",
-        "bb-static.com"
+        "bbcchinese.com"
       ]
     }
   ],

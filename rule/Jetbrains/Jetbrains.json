@@ -2,20 +2,20 @@
   "rules": [
     {
       "domain_suffix": [
-        "kotlinlang.org",
         "jetbrains.net",
-        "jetbrains.io",
-        "jetbrains.space",
-        "jetbrains.team",
-        "grazie.ai",
-        "jetbrains.com",
-        "jetbrains.ai",
-        "intellij.com",
-        "jetbrains.org",
-        "intellij.net",
         "kotlinconf.com",
+        "jetbrains.org",
+        "jetbrains.space",
+        "jetbrains.com",
         "datalore.io",
-        "intellij.org"
+        "intellij.org",
+        "jetbrains.io",
+        "intellij.com",
+        "grazie.ai",
+        "intellij.net",
+        "jetbrains.ai",
+        "kotlinlang.org",
+        "jetbrains.team"
       ]
     }
   ],

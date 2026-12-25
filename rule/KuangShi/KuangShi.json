@@ -2,33 +2,33 @@
   "rules": [
     {
       "domain_suffix": [
-        "visionhacker.com",
-        "imageplusplus.com",
-        "brainplusplus.com.cn",
-        "faceplusplus.com",
-        "faceid.com",
-        "yuesuoping.com",
-        "imageplusplus.com.cn",
-        "datafun.vip",
-        "faceplusplus.com.cn",
-        "koalacam.net",
-        "megvii.com",
-        "xlsdn.cn",
+        "face-plus-plus.com",
         "megcup.com",
-        "xcyuntech.cn",
-        "megvii-inc.com",
+        "datafun.vip",
+        "kaolacam.net",
+        "xiaodaijl.com",
         "imageplusplus.cn",
+        "megvii.com",
+        "xcyuntech.cn",
         "xlsdn.com",
-        "kuangshitech.com",
+        "imageplusplus.com.cn",
+        "megvii-inc.com",
+        "visionhacker.com",
         "imageplusplus.net",
         "brainpp.cn",
-        "xiaodaijl.com",
-        "face-plus-plus.com",
-        "kaolacam.net"
+        "faceid.com",
+        "xlsdn.cn",
+        "kuangshitech.com",
+        "brainplusplus.com.cn",
+        "imageplusplus.com",
+        "yuesuoping.com",
+        "faceplusplus.com",
+        "koalacam.net",
+        "faceplusplus.com.cn"
       ],
       "ip_cidr": [
-        "114.98.177.194/31",
-        "114.98.177.196/32"
+        "114.98.177.196/32",
+        "114.98.177.194/31"
       ]
     }
   ],

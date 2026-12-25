@@ -3,11 +3,11 @@
     {
       "domain_suffix": [
         "pypi.io",
-        "pypa.io",
         "pycon.org",
+        "python.org",
         "pypi.org",
-        "pythonhosted.org",
-        "python.org"
+        "pypa.io",
+        "pythonhosted.org"
       ]
     }
   ],

@@ -3,12 +3,12 @@
     {
       "domain_suffix": [
         "kalhlspd-a.akamaihd.net",
-        "m-content-viki.s.llnwi.net",
-        "viki.net",
-        "vikidash.akamaized.net",
         "viki.com",
-        "viki.io",
         "twemoji.maxcdn.com",
+        "m-content-viki.s.llnwi.net",
+        "vikidash.akamaized.net",
+        "viki.net",
+        "viki.io",
         "vikiplatform.com"
       ]
     }

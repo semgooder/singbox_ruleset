@@ -2,14 +2,14 @@
   "rules": [
     {
       "domain_suffix": [
-        "pximg.net",
-        "pixiv.org",
-        "booth.pm",
-        "pixiv.me",
         "pixiv.net",
         "fanbox.cc",
+        "pximg.net",
+        "booth.pm",
+        "pixiv.co.jp",
+        "pixiv.me",
         "pixiv.cat",
-        "pixiv.co.jp"
+        "pixiv.org"
       ]
     }
   ],

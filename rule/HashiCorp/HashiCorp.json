@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "packer.io",
-        "terraform.io",
         "vaultproject.io",
         "consul.io",
-        "vagrantcloud.com",
+        "packer.io",
         "nomadproject.io",
         "vagrantup.com",
+        "terraform.io",
+        "vagrantcloud.com",
         "hashicorp.com"
       ]
     }

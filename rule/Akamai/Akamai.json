@@ -3,11 +3,11 @@
     {
       "domain_suffix": [
         "akamaiedge.net",
-        "akamaistream.net",
         "akamaized.net",
+        "akamaistream.net",
         "akamai.net",
-        "akamaihd.net",
-        "akamai.com"
+        "akamai.com",
+        "akamaihd.net"
       ]
     }
   ],

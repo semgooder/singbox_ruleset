@@ -2,17 +2,17 @@
   "rules": [
     {
       "domain_suffix": [
-        "enet16.com",
-        "enet16.cn",
-        "xingzhiheyi.com",
-        "ciweekforum.com",
         "ezhu.com",
-        "enet369.com",
-        "enet.com.cn",
-        "enet16.net",
+        "enet16.com",
         "ezhu.cn",
         "mydor.com",
-        "enet16.com.cn"
+        "enet369.com",
+        "xingzhiheyi.com",
+        "ciweekforum.com",
+        "enet16.cn",
+        "enet16.net",
+        "enet16.com.cn",
+        "enet.com.cn"
       ]
     }
   ],

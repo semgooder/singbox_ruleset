@@ -2,16 +2,16 @@
   "rules": [
     {
       "domain_suffix": [
-        "blingoffice.com",
-        "xworld.net.cn",
         "marimall.cn",
-        "pdeepmatrix.com",
-        "mediaforce.cn",
-        "bfdcdn.com",
-        "pertalk.cn",
         "baifendian.com",
+        "bfdcdn.com",
+        "bfdcloud.com",
+        "pertalk.cn",
         "percent.cn",
-        "bfdcloud.com"
+        "blingoffice.com",
+        "mediaforce.cn",
+        "pdeepmatrix.com",
+        "xworld.net.cn"
       ]
     }
   ],

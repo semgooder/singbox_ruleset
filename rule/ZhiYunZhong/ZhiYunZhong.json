@@ -2,14 +2,14 @@
   "rules": [
     {
       "domain_suffix": [
-        "2taobao2jd.com",
-        "appgrub.com",
-        "optaim.com",
-        "igo52.com",
-        "iappad.com",
         "iapprank.com",
         "cloudau.cn",
-        "optaim.cn"
+        "iappad.com",
+        "2taobao2jd.com",
+        "optaim.cn",
+        "igo52.com",
+        "appgrub.com",
+        "optaim.com"
       ]
     }
   ],

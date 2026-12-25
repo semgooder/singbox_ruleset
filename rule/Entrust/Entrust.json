@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
+        "myatos.net",
+        "trendmicro.com",
         "affirmtrust.com",
         "atos.net",
-        "certificat2.com",
-        "trendmicro.com",
-        "myatos.net",
+        "entrust.net",
         "entrustdatacard.com",
-        "entrust.net"
+        "certificat2.com"
       ]
     }
   ],

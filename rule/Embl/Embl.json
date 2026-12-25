@@ -3,12 +3,12 @@
     {
       "domain_suffix": [
         "embl-hamburg.de",
-        "embl.de",
-        "ebi.ac.uk",
-        "embl.fr",
         "embl.it",
+        "ebi.ac.uk",
         "emblstatic.net",
-        "embl.org"
+        "embl.fr",
+        "embl.org",
+        "embl.de"
       ]
     }
   ],

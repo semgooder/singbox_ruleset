@@ -2,14 +2,14 @@
   "rules": [
     {
       "domain_suffix": [
-        "youyou.com",
-        "taihe.com",
-        "dmhmusic.com",
+        "91q.com",
         "youyou001.com",
-        "ttplayer.com",
         "submusic.cn",
         "qianqian.com",
-        "91q.com"
+        "dmhmusic.com",
+        "ttplayer.com",
+        "taihe.com",
+        "youyou.com"
       ]
     }
   ],
