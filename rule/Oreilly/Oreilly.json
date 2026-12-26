@@ -2,12 +2,12 @@
   "rules": [
     {
       "domain_suffix": [
-        "oreillystatic.com",
-        "orl.ly",
-        "oreilly.com",
-        "oreilly.com.cn",
         "oreil.ly",
-        "oreilly.review"
+        "oreilly.review",
+        "oreillystatic.com",
+        "oreilly.com.cn",
+        "oreilly.com",
+        "orl.ly"
       ]
     }
   ],

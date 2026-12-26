@@ -7,19 +7,19 @@
         "onedrive"
       ],
       "domain_suffix": [
-        "storage.msn.com",
-        "photos.live.com",
-        "spoprod-a.akamaihd.net",
-        "livefilestore.com",
-        "onedrive.live.com",
-        "storage.live.com",
-        "oneclient.sfx.ms",
-        "sharepointonline.com",
         "onedrive.com",
-        "skydrive.wns.windows.com",
+        "sharepointonline.com",
+        "livefilestore.com",
+        "spoprod-a.akamaihd.net",
         "sharepoint.com",
+        "onedrive.live.com",
+        "photos.live.com",
+        "storage.msn.com",
         "microsoftpersonalcontent.com",
-        "1drv.com"
+        "skydrive.wns.windows.com",
+        "oneclient.sfx.ms",
+        "1drv.com",
+        "storage.live.com"
       ]
     },
     {

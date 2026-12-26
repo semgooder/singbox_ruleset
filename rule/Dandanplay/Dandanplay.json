@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "acplay.net",
         "dandanplayer.com",
+        "acplay.net",
         "dandanplay.com"
       ]
     }

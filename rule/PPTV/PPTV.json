@@ -2,25 +2,25 @@
   "rules": [
     {
       "domain_suffix": [
-        "kidpp.cn",
-        "iptv.com.cn",
-        "kidkk.cn",
-        "pptvdata.com",
-        "jiwunote.com.cn",
-        "pptv.com",
-        "pplive.net",
-        "pplive.com.cn",
-        "synacast.com",
-        "kidyy.cn",
+        "bkrent.cn",
         "snrent.cn",
-        "pplive.cn",
+        "kidkk.cn",
+        "pptv.com",
         "pplive.com",
-        "pptvyun.com",
+        "pplive.cn",
+        "kidpp.cn",
         "pptvimg.com",
+        "pptvyun.com",
         "pptvnet.com",
+        "pplive.com.cn",
+        "pplive.net",
+        "synacast.com",
+        "pptvdata.com",
+        "kidyy.cn",
+        "iptv.com.cn",
+        "jiwunote.com.cn",
         "g1d.net",
-        "kidsn.cn",
-        "bkrent.cn"
+        "kidsn.cn"
       ]
     }
   ],

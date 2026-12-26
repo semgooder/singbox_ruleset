@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "imgo.tv",
         "hunantv.com",
+        "tazai.com",
+        "mgtv.com",
+        "hitv.com",
         "hunaniptv.com",
         "hifuntv.com",
-        "hitv.com",
-        "tazai.com",
-        "mgtv.com"
+        "imgo.tv"
       ]
     }
   ],

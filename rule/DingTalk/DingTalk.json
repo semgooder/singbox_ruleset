@@ -2,17 +2,17 @@
   "rules": [
     {
       "domain_suffix": [
-        "ddurl.to",
-        "dingtalk.com.cn",
-        "dingtalk.com",
+        "realapp.xin",
         "laiwang.com",
         "dg-work.cn",
         "dingtalk.cn",
-        "dingtalk.net",
-        "dingding.xin",
-        "dingtalkapps.com",
         "lwurl.to",
-        "realapp.xin"
+        "dingtalkapps.com",
+        "dingtalk.net",
+        "dingtalk.com",
+        "dingtalk.com.cn",
+        "ddurl.to",
+        "dingding.xin"
       ]
     }
   ],

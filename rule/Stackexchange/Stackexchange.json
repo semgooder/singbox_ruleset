@@ -2,26 +2,26 @@
   "rules": [
     {
       "domain_suffix": [
-        "codeforaliving.io",
-        "blogoverflow.com",
-        "tex-talk.net",
-        "stackoverflowbusiness.com",
         "stackmod.blog",
-        "sstatic.net",
-        "stackoverflow.email",
-        "stackoverflow.co",
-        "stackoverflowcareers.com",
         "stackapps.com",
+        "stackoverflowbusiness.com",
+        "stackoverflow.email",
         "stackexchange.com",
-        "askubuntu.com",
-        "stackauth.com",
-        "superuser.com",
-        "stackoverflow.com",
-        "mathoverflow.net",
+        "stackoverflow.co",
+        "blogoverflow.com",
+        "sstatic.net",
         "thesffblog.com",
-        "serverfault.com",
+        "stackauth.com",
+        "stackoverflow.blog",
+        "superuser.com",
         "stacksnippets.net",
-        "stackoverflow.blog"
+        "askubuntu.com",
+        "codeforaliving.io",
+        "mathoverflow.net",
+        "serverfault.com",
+        "stackoverflow.com",
+        "stackoverflowcareers.com",
+        "tex-talk.net"
       ]
     }
   ],

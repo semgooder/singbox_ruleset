@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "syhacked.com",
-        "ajplus.net",
         "sarajevopodopsadom.com",
         "palestineremix.com",
-        "aljazeera.net",
         "aljazeera.com",
-        "srebrenica360.com"
+        "ajplus.net",
+        "srebrenica360.com",
+        "syhacked.com",
+        "aljazeera.net"
       ]
     }
   ],
