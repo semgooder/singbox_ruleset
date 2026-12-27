@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "pvp.net",
         "riotgames.com",
+        "pvp.net",
         "riotcdn.net"
       ]
     }

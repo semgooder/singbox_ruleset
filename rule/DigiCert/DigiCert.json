@@ -2,20 +2,20 @@
   "rules": [
     {
       "domain_suffix": [
-        "digicert-cn.com",
+        "public-trust.com",
+        "dcocsp.cn",
+        "thawte.com",
+        "freessl.com",
+        "rapidssl.com",
         "digicert.cn",
         "quovadisglobal.com",
-        "freessl.com",
-        "thawte.com",
-        "dcocsp.cn",
-        "public-trust.com",
-        "geotrust.com",
-        "digicert.com",
-        "rapidssl.com",
+        "thawte.de",
         "digitalcertvalidation.com",
-        "thawte.fr",
+        "digicert-cn.com",
+        "digicert.com",
+        "geotrust.com",
         "digicert-validation.com",
-        "thawte.de"
+        "thawte.fr"
       ]
     }
   ],

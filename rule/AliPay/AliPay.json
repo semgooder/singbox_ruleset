@@ -2,27 +2,27 @@
   "rules": [
     {
       "domain_suffix": [
-        "alipaylog.com",
-        "alipay-eco.com",
+        "ifaa.org.cn",
+        "alipayobjects.com",
         "alipay.net",
-        "alipay.com",
         "alipay-corp.com",
-        "alipay.com.cn",
-        "alipay",
-        "luohanacademy.com",
+        "alipay.hk",
         "alipayeshop.com",
+        "sinopayment.com.cn",
+        "alipay.com",
+        "alipay-inc.com",
         "alipaymo.com",
         "alipayplus.com",
-        "alipayobjects.com",
-        "alipay-inc.com",
-        "alipay.hk",
+        "alipay-eco.com",
+        "alipay.cn",
+        "alipay",
+        "alipaydesign.com",
+        "luohanacademy.com",
         "alipaydev.com",
         "alipaydns.com",
-        "alipaydesign.com",
-        "alipay-traffic.com",
-        "ifaa.org.cn",
-        "alipay.cn",
-        "sinopayment.com.cn"
+        "alipay.com.cn",
+        "alipaylog.com",
+        "alipay-traffic.com"
       ]
     }
   ],

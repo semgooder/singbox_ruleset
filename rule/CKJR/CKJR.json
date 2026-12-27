@@ -2,19 +2,19 @@
   "rules": [
     {
       "domain_suffix": [
-        "tjckjr.com",
-        "tengkaxx.com",
-        "ckjr001.cn",
-        "51ckjr.com",
         "ckjr001.com",
-        "ckjryy.com",
-        "myckjr.cn",
-        "myckjr.com",
-        "meituo.shop",
-        "tkckjr.com",
         "sxyckjr.com",
+        "qxckjr.com",
+        "ckjr001.cn",
         "tengkackjr.com",
-        "qxckjr.com"
+        "myckjr.cn",
+        "tjckjr.com",
+        "tkckjr.com",
+        "51ckjr.com",
+        "tengkaxx.com",
+        "meituo.shop",
+        "myckjr.com",
+        "ckjryy.com"
       ]
     }
   ],

@@ -2,12 +2,12 @@
   "rules": [
     {
       "domain_suffix": [
-        "snapkit.co",
+        "snapads.com",
         "snap.com",
         "snapchat.com",
-        "snap-dev.net",
         "sc-cdn.net",
-        "snapads.com"
+        "snapkit.co",
+        "snap-dev.net"
       ]
     }
   ],

@@ -2,12 +2,12 @@
   "rules": [
     {
       "domain_suffix": [
-        "zdassets.com",
-        "zdusercontent.com",
-        "outbound.io",
-        "zendesk.com",
         "zndsk.com",
-        "zopim.com"
+        "outbound.io",
+        "zopim.com",
+        "zendesk.com",
+        "zdusercontent.com",
+        "zdassets.com"
       ]
     }
   ],

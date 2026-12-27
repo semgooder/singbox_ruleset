@@ -2,18 +2,18 @@
   "rules": [
     {
       "domain_suffix": [
-        "ibm",
-        "ibm.us",
-        "s81c.com",
-        "bluemix.com",
         "weatherchannel",
-        "s-bluemix.net",
-        "weather.com",
-        "ibm.com",
-        "bluemix.net",
+        "bluemix.com",
+        "s81c.com",
         "appdomain.cloud",
+        "weather.com",
+        "bluemix.net",
+        "ibm.com",
         "ibm.eu",
-        "ibm.net"
+        "s-bluemix.net",
+        "ibm.net",
+        "ibm",
+        "ibm.us"
       ]
     }
   ],

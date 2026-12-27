@@ -2,20 +2,20 @@
   "rules": [
     {
       "domain_suffix": [
-        "9cdn.net",
-        "9nation.com.au",
         "freeviewplus.net.au",
-        "nineentertainmentco.com.au",
-        "9news.com.au",
-        "nineentertainment.com.au",
-        "mi9cdn.com",
-        "ninemsn.com.au",
-        "static9.net.au",
-        "ninemediaroom.com.au",
         "mi9.com.au",
-        "yourtv.com.au",
+        "ninemsn.com.au",
+        "mi9cdn.com",
+        "9nation.com.au",
+        "nine.com.au",
         "9now.com.au",
-        "nine.com.au"
+        "ninemediaroom.com.au",
+        "9news.com.au",
+        "static9.net.au",
+        "nineentertainmentco.com.au",
+        "9cdn.net",
+        "yourtv.com.au",
+        "nineentertainment.com.au"
       ]
     }
   ],

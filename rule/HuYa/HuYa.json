@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "huyagame.cn",
         "snapplay.com",
+        "huyagame.cn",
         "huya.com",
         "peiwanlu.com"
       ]

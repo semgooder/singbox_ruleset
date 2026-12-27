@@ -7,24 +7,24 @@
         "tvbtracking.azurewebsites.net"
       ],
       "domain_suffix": [
-        "mytvsuperlimited.sc.omtrdc.net",
-        "content.jwplatform.com",
-        "tvbanywhere.com.sg",
-        "videos-f.jwpsrv.com",
-        "encoretvb.com",
-        "bigbigshop.com",
         "tvbc.com.cn",
-        "tvbeventpower.com.hk",
-        "mytvsuper.com",
         "youboranqs01.com",
+        "mytvsuper.com",
+        "tvbanywhere.com",
+        "bigbigshop.com",
+        "tvbeventpower.com.hk",
+        "tvmedia.net.au",
+        "tvbanywhere.com.sg",
+        "tvbusa.com",
+        "content.jwplatform.com",
+        "bigbigchannel.com.hk",
+        "encoretvb.com",
+        "tvbweekly.com",
+        "mytvsuperlimited.sc.omtrdc.net",
         "mytvsuperlimited.hb.omtrdc.net",
         "tvb.com",
-        "bigbigchannel.com.hk",
-        "tvb.com.au",
-        "tvbusa.com",
-        "tvmedia.net.au",
-        "tvbanywhere.com",
-        "tvbweekly.com"
+        "videos-f.jwpsrv.com",
+        "tvb.com.au"
       ]
     }
   ],
