@@ -2,16 +2,16 @@
   "rules": [
     {
       "domain_suffix": [
-        "txsf.com",
-        "nree.cn",
-        "soufun.com.cn",
-        "soufun.com",
+        "soufunimg.com",
         "villachina.com",
+        "soufun.com.cn",
+        "nree.cn",
         "villachina.com.cn",
-        "fang.com",
         "hkproperty.com",
         "houselight.cn",
-        "soufunimg.com"
+        "txsf.com",
+        "fang.com",
+        "soufun.com"
       ]
     }
   ],

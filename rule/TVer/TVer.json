@@ -2,12 +2,12 @@
   "rules": [
     {
       "domain_suffix": [
-        "edge.api.brightcove.com",
-        "gorin.jp",
         "tver.jp",
-        "tver.co.jp",
+        "gorin.jp",
+        "edge.api.brightcove.com",
         "screens-lab.jp",
-        "dogatch.jp"
+        "dogatch.jp",
+        "tver.co.jp"
       ]
     }
   ],

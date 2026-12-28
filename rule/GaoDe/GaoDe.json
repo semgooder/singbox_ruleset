@@ -2,15 +2,15 @@
   "rules": [
     {
       "domain_suffix": [
-        "amapauto.com",
-        "amap.com",
-        "anav.com",
-        "a-map.vip",
-        "gaode.com",
-        "a-map.link",
-        "a-map.co",
         "autonavi.com",
-        "a-map.cn"
+        "gaode.com",
+        "a-map.cn",
+        "a-map.vip",
+        "amapauto.com",
+        "a-map.link",
+        "anav.com",
+        "a-map.co",
+        "amap.com"
       ]
     }
   ],

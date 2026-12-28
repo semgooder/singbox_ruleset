@@ -2,18 +2,18 @@
   "rules": [
     {
       "domain_suffix": [
-        "manoramanews.com",
-        "manoramayearbook.in",
-        "vanitaonline.com",
-        "manoramaonline.com",
-        "vanithaveedu.com",
-        "theman.in",
-        "theweek.in",
-        "manorama.com",
-        "malayalamanorama.com",
         "radiomango.fm",
+        "manoramayearbook.in",
+        "theman.in",
+        "vanithaveedu.com",
+        "malayalamanorama.com",
+        "theweek.in",
+        "vanitaonline.com",
         "vanitha.in",
-        "onmanorama.com"
+        "manoramaonline.com",
+        "onmanorama.com",
+        "manoramanews.com",
+        "manorama.com"
       ]
     }
   ],

@@ -2,15 +2,15 @@
   "rules": [
     {
       "domain_suffix": [
-        "cainiao-inc.cn",
-        "guoguo-app.com",
         "cainiao.com",
+        "cainiao.com.cn",
+        "cainiao-inc.cn",
+        "cainiaoyizhan.com",
+        "guoguo-app.com",
+        "xiaog.xyz",
         "cainiao-inc.com",
         "cainiao-inc.net",
-        "cainiao.com.cn",
-        "cainiaoyizhan.com",
-        "56che.com",
-        "xiaog.xyz"
+        "56che.com"
       ]
     }
   ],

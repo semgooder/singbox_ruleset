@@ -2,28 +2,28 @@
   "rules": [
     {
       "domain_suffix": [
-        "rarbg.bypassed.org",
-        "rarbgmirror.org",
-        "rarbgto.org",
+        "rarbg.link",
         "rarbgunblock.com",
-        "rarbgaccessed.org",
-        "proxyrarbg.org",
-        "rarbg.to",
-        "rarbg.is",
-        "dyncdn.me",
-        "rarbg.me",
-        "rarbg.unblocked.vc",
         "rarbgmirror.xyz",
-        "rarbgget.org",
-        "rarbggo.org",
-        "rarbgprx.org",
+        "rarbg.unblocked.vc",
+        "rarbg.bypassed.org",
         "rarbgunblock.org",
         "rarbgproxy.org",
+        "rarbg.is",
+        "proxyrarbg.org",
+        "rarbg.me",
         "rarbgmirror.com",
-        "rarbgs.com",
+        "rarbggo.org",
         "rarbgaccess.org",
+        "rarbg.to",
         "rarbgway.org",
-        "rarbg.link"
+        "rarbgprx.org",
+        "rarbgmirror.org",
+        "dyncdn.me",
+        "rarbgget.org",
+        "rarbgs.com",
+        "rarbgaccessed.org",
+        "rarbgto.org"
       ]
     }
   ],

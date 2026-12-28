@@ -2,25 +2,25 @@
   "rules": [
     {
       "domain_suffix": [
-        "tigr.link",
-        "tigerbbs.cn",
-        "itigerup.com",
-        "xiaohu8.com",
-        "itiger.com",
-        "iotaskyt.com",
-        "tbdesk.com",
-        "tigerbrokers.net",
-        "zhijianfengyi.cn",
-        "iotaskyty.com",
-        "play-analytics.com",
         "itigergrowtha.com",
         "tigertcp.cn",
-        "tigerfintech.com",
-        "tigerbbs.com",
+        "iotaskyty.com",
+        "itiger.com",
         "laohu8.com",
-        "zhijianfengyi.com",
+        "tigerfintech.com",
+        "iotaskyt.com",
+        "zhijianfengyi.cn",
         "ftfast.com",
-        "skytigris.cn"
+        "tbdesk.com",
+        "itigerup.com",
+        "tigerbbs.com",
+        "xiaohu8.com",
+        "tigr.link",
+        "play-analytics.com",
+        "skytigris.cn",
+        "tigerbrokers.net",
+        "tigerbbs.cn",
+        "zhijianfengyi.com"
       ]
     }
   ],

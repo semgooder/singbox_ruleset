@@ -2,12 +2,12 @@
   "rules": [
     {
       "domain_suffix": [
-        "usertrust.com",
+        "positivessl.com",
         "optimumssl.com",
-        "sectigo.com",
+        "usertrust.com",
         "enterprisessl.com",
         "instantssl.com",
-        "positivessl.com",
+        "sectigo.com",
         "hackerguardian.com"
       ]
     }

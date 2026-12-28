@@ -2,18 +2,18 @@
   "rules": [
     {
       "domain_suffix": [
-        "tysurl.com",
-        "gz12301.com",
-        "hifortune.net",
-        "tianyablog.com",
-        "tianyaclub.com",
-        "laibafile.cn",
-        "tianyaui.com",
-        "tianya.cn",
-        "hainan.net",
         "hainan.com",
+        "tianyaclub.com",
         "tianya.com.cn",
+        "tianya.cn",
+        "laibafile.cn",
+        "tysurl.com",
+        "tianyaui.com",
         "hibusiness.com",
+        "hainan.net",
+        "hifortune.net",
+        "gz12301.com",
+        "tianyablog.com",
         "hi114.cn"
       ]
     }

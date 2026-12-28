@@ -3,9 +3,9 @@
     {
       "domain_suffix": [
         "digitaloceanspaces.com",
+        "digitalocean.com",
         "nginxconfig.io",
-        "do.co",
-        "digitalocean.com"
+        "do.co"
       ]
     }
   ],

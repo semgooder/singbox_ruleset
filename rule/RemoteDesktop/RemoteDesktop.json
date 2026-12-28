@@ -3,13 +3,13 @@
     {
       "process_name": [
         "SunloginClient.exe",
-        "ToDesk_Service.exe",
-        "ToDesk_Setup.exe",
+        "CrashReport.exe",
         "ToDesk.exe",
         "mstsc.exe",
-        "CrashReport.exe",
+        "ToDesk_Setup.exe",
         "ToDesk_Session.exe",
         "devcon.exe",
+        "ToDesk_Service.exe",
         "DriverInstaller.exe"
       ]
     }

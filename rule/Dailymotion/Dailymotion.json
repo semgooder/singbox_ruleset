@@ -2,11 +2,11 @@
   "rules": [
     {
       "domain_suffix": [
-        "dm-event.net",
         "dmcdn.net",
+        "dai.ly",
+        "dm-event.net",
         "dailymotion.com",
-        "dmxleo.com",
-        "dai.ly"
+        "dmxleo.com"
       ]
     }
   ],

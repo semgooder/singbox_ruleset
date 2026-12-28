@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "zalo.me",
-        "zaloapp.com"
+        "zaloapp.com",
+        "zalo.me"
       ]
     }
   ],

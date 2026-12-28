@@ -2,12 +2,12 @@
   "rules": [
     {
       "domain_suffix": [
-        "nettyinternet.com",
         "dtvce.com",
+        "nettyinternet.com",
         "att.tv",
         "directv.com",
-        "attwatchtv.com",
-        "atttvnow.com"
+        "atttvnow.com",
+        "attwatchtv.com"
       ]
     }
   ],

@@ -2,12 +2,12 @@
   "rules": [
     {
       "domain_suffix": [
+        "emome.net",
+        "cht.com.tw",
+        "xuite.net",
         "chtf.org.tw",
         "hinet.net",
-        "cht.com.tw",
         "gtlsca.nat.gov.tw",
-        "xuite.net",
-        "emome.net",
         "litv.tv"
       ]
     }

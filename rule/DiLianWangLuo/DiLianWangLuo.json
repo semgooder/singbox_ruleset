@@ -2,20 +2,20 @@
   "rules": [
     {
       "domain_suffix": [
-        "acadn.com",
         "dlgslb.cn",
-        "flxdns.com",
-        "acadn.cn",
-        "globalcdn.cn",
         "tlgslb.com",
-        "bbbcdns.com",
-        "tlgslb.cn",
+        "acadn.cn",
         "dlgslb.net",
-        "mcadn.cn",
         "fastcdn.com",
+        "mcadn.cn",
+        "flxdns.cn",
         "dwion.com",
+        "acadn.com",
         "fastcdn.com.cn",
-        "flxdns.cn"
+        "flxdns.com",
+        "tlgslb.cn",
+        "globalcdn.cn",
+        "bbbcdns.com"
       ]
     }
   ],

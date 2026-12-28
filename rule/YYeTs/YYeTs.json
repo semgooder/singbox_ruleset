@@ -2,27 +2,27 @@
   "rules": [
     {
       "domain_suffix": [
+        "jstucdn.com",
+        "zimuzu.io",
+        "got002.com",
+        "zmzapi.com",
+        "zmz2019.com",
         "rrys.tv",
         "zimuzu.com",
-        "p4pfile.com",
-        "zimuzu.tv",
-        "rrys2019.com",
-        "jstucdn.com",
         "playcvn.com",
-        "zmz003.com",
-        "zmz2019.com",
-        "got002.com",
+        "rrysapp.com",
+        "rrys2019.com",
+        "zimuzu.tv",
         "zmz004.com",
+        "got001.com",
         "zmz001.com",
         "zmzapi.net",
-        "zmzapi.com",
-        "rrys2020.com",
-        "yyets.com",
         "zmzfile.com",
-        "zimuzu.io",
-        "rrysapp.com",
+        "p4pfile.com",
+        "zmz003.com",
+        "yyets.com",
         "zmz002.com",
-        "got001.com"
+        "rrys2020.com"
       ]
     }
   ],
