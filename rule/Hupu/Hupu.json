@@ -2,18 +2,18 @@
   "rules": [
     {
       "domain_suffix": [
-        "hupucdn.com",
-        "vwanjia.com",
-        "hupu.gg",
-        "afpchinesesports.com",
-        "hellof1.com",
         "hupu.io",
-        "hupujrs.com",
-        "shihuo.cn",
         "hoopchina.com",
         "goalhi.cn",
+        "afpchinesesports.com",
+        "hupucdn.com",
+        "hupujrs.com",
         "hupu.com",
-        "hoopchina.com.cn"
+        "hupu.gg",
+        "shihuo.cn",
+        "vwanjia.com",
+        "hoopchina.com.cn",
+        "hellof1.com"
       ]
     }
   ],

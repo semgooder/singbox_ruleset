@@ -2,26 +2,26 @@
   "rules": [
     {
       "domain_suffix": [
-        "ztehotel.com",
-        "nubia.net.cn",
-        "zte.com.cn",
-        "zte.net",
-        "nubia.cc",
-        "ztemall.com",
-        "ztedevices.com",
-        "ztehotel.com.cn",
-        "ztedevice.com.cn",
-        "zxingyun.com",
-        "3gcare.cn",
-        "nubia.cn",
-        "shouhubao.com.cn",
-        "nubia.mobi",
-        "ztehotel.net",
-        "redmagic.com",
         "nubia.com",
+        "ztedevice.com",
         "nubia.com.cn",
+        "ztehotel.com",
+        "zxingyun.com",
+        "redmagic.com",
+        "ztehotel.com.cn",
+        "zte.net",
+        "ztedevices.com",
+        "3gcare.cn",
+        "nubia.cc",
+        "nubia.mobi",
+        "nubia.cn",
+        "zte.com.cn",
         "ztems.com",
-        "ztedevice.com"
+        "shouhubao.com.cn",
+        "ztemall.com",
+        "nubia.net.cn",
+        "ztehotel.net",
+        "ztedevice.com.cn"
       ]
     }
   ],

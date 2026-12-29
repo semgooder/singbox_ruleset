@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "shopify.dev",
         "myshopify.com",
         "shop.app",
-        "shopifycdn.com",
-        "shopifycloud.com",
-        "shopifysvc.com",
         "shopify.com",
+        "shopifycloud.com",
+        "shopify.dev",
+        "shopifysvc.com",
+        "shopifycdn.com",
         "shopifystatus.com"
       ]
     }

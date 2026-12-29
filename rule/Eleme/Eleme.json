@@ -2,19 +2,19 @@
   "rules": [
     {
       "domain_suffix": [
-        "youcaishop.cn",
-        "elenet.me",
         "fengniaopaotui.cn",
-        "eleme.cn",
-        "eleme.io",
-        "ele.to",
-        "elemecdn.com",
-        "elemecdn.cn",
         "eleme.com.cn",
-        "ele.me",
+        "elenet.me",
+        "ele.to",
         "fengniaozhongbao.cn",
+        "eleme.cn",
+        "elemecdn.cn",
         "xyzele.com",
-        "xingxuanwaimai.com"
+        "eleme.io",
+        "ele.me",
+        "youcaishop.cn",
+        "xingxuanwaimai.com",
+        "elemecdn.com"
       ]
     }
   ],

@@ -10,17 +10,17 @@
         "discovery.uplynk.com"
       ],
       "domain_suffix": [
-        "discoveryplus.in",
-        "discovery.com",
-        "disco-api.com",
         "discoveryplus.co.uk",
-        "dnitv.com",
-        "uplynk.com",
-        "mobile-collector.newrelic.com",
-        "fwmrm.net",
-        "discoveryplus.com",
+        "discoveryplus.in",
         "litix.io",
-        "getblueshift.com"
+        "discovery.com",
+        "mobile-collector.newrelic.com",
+        "disco-api.com",
+        "fwmrm.net",
+        "uplynk.com",
+        "getblueshift.com",
+        "dnitv.com",
+        "discoveryplus.com"
       ]
     }
   ],

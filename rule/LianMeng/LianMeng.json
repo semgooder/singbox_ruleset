@@ -2,19 +2,19 @@
   "rules": [
     {
       "domain_suffix": [
-        "faceu.com",
-        "qmoji.net",
-        "ulikecam.com",
         "ulikecam.cn",
+        "ulikecam.mobi",
+        "faceu.com",
+        "faceu.com.cn",
+        "faceu.net",
+        "qmoji.mobi",
+        "qmoji.net",
+        "ulikecam.net",
         "bqtalk.com",
         "2333333333333.com",
         "heycan.com",
         "faceu.mobi",
-        "faceu.com.cn",
-        "ulikecam.mobi",
-        "ulikecam.net",
-        "qmoji.mobi",
-        "faceu.net"
+        "ulikecam.com"
       ]
     }
   ],

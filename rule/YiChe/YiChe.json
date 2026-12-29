@@ -2,11 +2,11 @@
   "rules": [
     {
       "domain_suffix": [
+        "cheyisou.com",
+        "bitauto.com",
         "bitautoimg.com",
         "yccdn.com",
-        "bitauto.com",
-        "yiche.com",
-        "cheyisou.com"
+        "yiche.com"
       ]
     }
   ],

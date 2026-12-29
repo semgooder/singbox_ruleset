@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "trk.bonsa.net",
-        "truthsocial.com"
+        "truthsocial.com",
+        "trk.bonsa.net"
       ]
     }
   ],

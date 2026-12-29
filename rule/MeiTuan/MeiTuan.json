@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "meituan.com",
         "maoyan.com",
-        "sankuai.com",
-        "meituan.net",
-        "dianping.com",
         "neixin.cn",
-        "mtyun.com"
+        "mtyun.com",
+        "dianping.com",
+        "meituan.net",
+        "meituan.com",
+        "sankuai.com"
       ]
     }
   ],
