@@ -2,15 +2,15 @@
   "rules": [
     {
       "domain_suffix": [
-        "logicoolg.com",
         "logitech.com",
-        "logitech.biz",
         "logitech.fr",
-        "logitechg.fr",
         "worldsfastestgamer.net",
-        "logicool.co.jp",
         "logi.com",
-        "logitechg.com"
+        "logicoolg.com",
+        "logitechg.com",
+        "logitechg.fr",
+        "logicool.co.jp",
+        "logitech.biz"
       ]
     }
   ],

@@ -2,11 +2,11 @@
   "rules": [
     {
       "domain_suffix": [
-        "movefrees.com",
         "movefreerewards.com",
-        "move-free.net",
-        "movefree.cn",
         "keepmovingwithmovefree.com",
+        "movefree.cn",
+        "movefrees.com",
+        "move-free.net",
         "schiffvitamins.com",
         "movefreeoffers.com"
       ]

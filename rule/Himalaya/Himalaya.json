@@ -2,23 +2,23 @@
   "rules": [
     {
       "domain_suffix": [
-        "9nali.com",
-        "tableauxmly.com",
-        "ximalayadata.com",
-        "soundconch.com",
         "ximalaya.tv",
-        "zhishiv.com",
-        "qingxuetang.com",
-        "himalaya.com",
-        "zhishinn.com",
-        "ximalaya.fm",
-        "zhishif.com",
-        "xmcdn.com",
         "zhishiu.com",
+        "ximalayadata.com",
         "himalaya.cool",
-        "conchdate.com",
+        "zhishif.com",
+        "tableauxmly.com",
+        "zhishinn.com",
+        "xima.tv",
+        "himalaya.com",
+        "soundconch.com",
         "ximalaya.com",
-        "xima.tv"
+        "conchdate.com",
+        "xmcdn.com",
+        "zhishiv.com",
+        "ximalaya.fm",
+        "qingxuetang.com",
+        "9nali.com"
       ]
     }
   ],

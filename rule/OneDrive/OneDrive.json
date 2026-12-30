@@ -2,30 +2,30 @@
   "rules": [
     {
       "domain_keyword": [
+        "skydrive",
         "onedrive",
-        "1drv",
-        "skydrive"
+        "1drv"
       ],
       "domain_suffix": [
         "1drv.com",
-        "storage.msn.com",
-        "sharepoint.com",
-        "onedrive.com",
-        "livefilestore.com",
-        "onedrive.live.com",
-        "skydrive.wns.windows.com",
-        "photos.live.com",
         "storage.live.com",
+        "onedrive.live.com",
+        "storage.msn.com",
+        "microsoftpersonalcontent.com",
+        "photos.live.com",
         "spoprod-a.akamaihd.net",
+        "sharepoint.com",
         "sharepointonline.com",
+        "onedrive.com",
         "oneclient.sfx.ms",
-        "microsoftpersonalcontent.com"
+        "livefilestore.com",
+        "skydrive.wns.windows.com"
       ]
     },
     {
       "process_name": [
-        "OneDriveUpdater",
-        "OneDrive"
+        "OneDrive",
+        "OneDriveUpdater"
       ]
     }
   ],

@@ -2,22 +2,22 @@
   "rules": [
     {
       "domain_suffix": [
-        "meridian.net",
-        "funnyordie.com",
-        "cstatic.net",
-        "voxops.net",
-        "theverge.com",
-        "voxcreative.com",
-        "voxmedia.com",
-        "eater.com",
-        "polygon.com",
-        "racked.com",
-        "curbed.com",
-        "vox.com",
         "recode.net",
         "vox-cdn.com",
+        "racked.com",
+        "polygon.com",
         "sbnation.com",
-        "voxfieldguide.com"
+        "vox.com",
+        "voxcreative.com",
+        "voxops.net",
+        "voxmedia.com",
+        "voxfieldguide.com",
+        "funnyordie.com",
+        "cstatic.net",
+        "eater.com",
+        "meridian.net",
+        "curbed.com",
+        "theverge.com"
       ]
     }
   ],

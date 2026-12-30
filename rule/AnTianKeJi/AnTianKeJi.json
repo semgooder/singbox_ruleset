@@ -2,17 +2,17 @@
   "rules": [
     {
       "domain_suffix": [
-        "antiy.net.cn",
-        "avlyun.com",
         "cloud-backup.com.cn",
+        "avlinsight.com",
         "antiycloud.com",
-        "avlsec.com",
-        "antiy.com",
         "avlyun.cn",
-        "avlyun.net",
         "avlyun.org",
+        "avlyun.net",
+        "antiy.net.cn",
         "antiy.cn",
-        "avlinsight.com"
+        "avlsec.com",
+        "avlyun.com",
+        "antiy.com"
       ]
     }
   ],

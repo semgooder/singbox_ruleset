@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "naver.com",
-        "smartmediarep.com"
+        "smartmediarep.com",
+        "naver.com"
       ]
     }
   ],

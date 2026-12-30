@@ -2,14 +2,14 @@
   "rules": [
     {
       "domain_suffix": [
-        "lldns.net",
-        "limelight.com",
-        "delvenetworks.com",
         "llnw.com",
         "llnw-trials.com",
-        "llnwd.net",
         "llnwi.net",
-        "llnw.net"
+        "llnwd.net",
+        "llnw.net",
+        "delvenetworks.com",
+        "limelight.com",
+        "lldns.net"
       ]
     }
   ],

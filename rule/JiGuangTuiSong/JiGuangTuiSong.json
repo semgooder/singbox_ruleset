@@ -2,24 +2,24 @@
   "rules": [
     {
       "domain_suffix": [
-        "japps.cn",
-        "jchat.io",
-        "kc9.cn",
-        "s0n.cn",
-        "jpushoa.com",
-        "e0n.cn",
-        "jsurvey.cn",
-        "42r.cn",
-        "aurorapush.cn",
+        "jmlk.co",
         "5566ua.com",
-        "jiguang.cn",
-        "jvoice.cn",
-        "n0q.cn",
-        "jpush.cn",
-        "pushcfg.com",
+        "jsurvey.cn",
+        "kc9.cn",
+        "e0n.cn",
         "easytomessage.com",
         "jpush.io",
-        "jmlk.co"
+        "jvoice.cn",
+        "s0n.cn",
+        "aurorapush.cn",
+        "jchat.io",
+        "jpush.cn",
+        "jpushoa.com",
+        "japps.cn",
+        "n0q.cn",
+        "pushcfg.com",
+        "42r.cn",
+        "jiguang.cn"
       ]
     }
   ],

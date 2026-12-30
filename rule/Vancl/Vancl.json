@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "vcimg.com",
         "vancl.com",
+        "vcimg.com",
         "vanclimg.com"
       ]
     }

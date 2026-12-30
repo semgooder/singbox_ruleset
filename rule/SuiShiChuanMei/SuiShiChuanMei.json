@@ -2,20 +2,20 @@
   "rules": [
     {
       "domain_suffix": [
-        "ebaidutv.com",
-        "socialjia.com",
-        "weibopie.com",
-        "smartsocial.cn",
+        "quyaoya.cn",
         "quyaoya.com",
         "socialpls.com",
+        "ebaidutv.com",
         "mipujia.cn",
-        "91friend.com",
-        "quyaoya.cn",
-        "mobhui.com",
-        "mobhui.cn",
+        "socialjia.com",
+        "weibopie.com",
         "aojiamarly.com",
+        "adsit.cn",
+        "mobhui.com",
         "mipujia.com",
-        "adsit.cn"
+        "91friend.com",
+        "smartsocial.cn",
+        "mobhui.cn"
       ]
     }
   ],

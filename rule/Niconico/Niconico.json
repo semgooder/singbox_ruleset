@@ -3,14 +3,14 @@
     {
       "domain_suffix": [
         "niconico.com",
+        "simg.jp",
+        "nicoseiga.jp",
         "nimg.jp",
         "nicomanga.jp",
-        "dmc.nico",
-        "simg.jp",
-        "nicovideo.jp",
-        "socdm.com",
         "nicodic.jp",
-        "nicoseiga.jp"
+        "nicovideo.jp",
+        "dmc.nico",
+        "socdm.com"
       ]
     }
   ],

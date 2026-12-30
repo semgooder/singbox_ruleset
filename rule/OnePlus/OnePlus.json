@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "oneplus.net",
         "oneplusmobile.com",
-        "oneplus.cn",
-        "opstatics.com",
         "oneplusbbs.com",
+        "oneplus.net",
         "oneplus.com",
-        "h2os.com"
+        "oneplus.cn",
+        "h2os.com",
+        "opstatics.com"
       ]
     }
   ],

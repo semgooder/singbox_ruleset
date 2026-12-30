@@ -2,16 +2,16 @@
   "rules": [
     {
       "domain": [
+        "link.theplatform.com",
         "cbsi.live.ott.irdeto.com",
         "cbsservice.aws.syncbak.com",
-        "link.theplatform.com",
         "cbsplaylistserver.aws.syncbak.com"
       ],
       "domain_suffix": [
         "cbsaavideo.com",
+        "cbsivideo.com",
         "cbsi.com",
         "paramountplus.com",
-        "cbsivideo.com",
         "pplusstatic.com"
       ]
     }

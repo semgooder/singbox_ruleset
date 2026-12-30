@@ -2,15 +2,15 @@
   "rules": [
     {
       "domain_suffix": [
-        "theater-kktv.cdn.hinet.net",
-        "kktv.com.tw",
-        "kk.stream",
-        "kktix.com",
-        "kkbox-prime.com",
         "kfs.io",
-        "kktv.me",
         "kkbox.com.tw",
-        "kkbox.com"
+        "kk.stream",
+        "kktv.me",
+        "kkbox-prime.com",
+        "theater-kktv.cdn.hinet.net",
+        "kktix.com",
+        "kkbox.com",
+        "kktv.com.tw"
       ]
     }
   ],
