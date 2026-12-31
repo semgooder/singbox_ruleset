@@ -2,20 +2,20 @@
   "rules": [
     {
       "domain_suffix": [
-        "brightcove.imgix.net",
-        "bcovlive.io",
-        "bcove.video",
-        "brightcovecdn.com",
-        "bcovlive-a.akamaihd.net",
-        "videojs.com",
-        "zencdn.net",
-        "zencoder.com",
         "brightcove.net",
-        "brightcove.services",
         "boltdns.net",
+        "bcovlive-a.akamaihd.net",
+        "zencdn.net",
+        "brightcove.com",
         "bcvp0rtal.com",
+        "zencoder.com",
+        "videojs.com",
+        "brightcove.services",
+        "brightcove.imgix.net",
+        "brightcovecdn.com",
+        "bcove.video",
         "bcsecure01-a.akamaihd.net",
-        "brightcove.com"
+        "bcovlive.io"
       ]
     }
   ],

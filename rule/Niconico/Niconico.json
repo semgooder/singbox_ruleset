@@ -2,15 +2,15 @@
   "rules": [
     {
       "domain_suffix": [
-        "niconico.com",
-        "simg.jp",
-        "nicoseiga.jp",
-        "nimg.jp",
-        "nicomanga.jp",
         "nicodic.jp",
         "nicovideo.jp",
+        "simg.jp",
+        "socdm.com",
         "dmc.nico",
-        "socdm.com"
+        "niconico.com",
+        "nicoseiga.jp",
+        "nicomanga.jp",
+        "nimg.jp"
       ]
     }
   ],

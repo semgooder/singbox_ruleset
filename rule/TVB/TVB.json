@@ -2,29 +2,29 @@
   "rules": [
     {
       "domain": [
-        "tvbtracking.azurewebsites.net",
         "bcbolt446c5271-a.akamaihd.net",
-        "edge.api.brightcove.com"
+        "edge.api.brightcove.com",
+        "tvbtracking.azurewebsites.net"
       ],
       "domain_suffix": [
         "tvmedia.net.au",
+        "mytvsuperlimited.hb.omtrdc.net",
+        "tvb.com.au",
         "tvbanywhere.com",
+        "bigbigchannel.com.hk",
+        "bigbigshop.com",
+        "mytvsuperlimited.sc.omtrdc.net",
+        "tvbc.com.cn",
+        "tvbeventpower.com.hk",
+        "tvbweekly.com",
+        "content.jwplatform.com",
+        "tvbanywhere.com.sg",
+        "youboranqs01.com",
         "mytvsuper.com",
         "encoretvb.com",
-        "youboranqs01.com",
-        "mytvsuperlimited.hb.omtrdc.net",
-        "bigbigchannel.com.hk",
-        "tvbanywhere.com.sg",
         "tvb.com",
-        "mytvsuperlimited.sc.omtrdc.net",
-        "tvbeventpower.com.hk",
         "tvbusa.com",
-        "tvbc.com.cn",
-        "bigbigshop.com",
-        "content.jwplatform.com",
-        "videos-f.jwpsrv.com",
-        "tvbweekly.com",
-        "tvb.com.au"
+        "videos-f.jwpsrv.com"
       ]
     }
   ],

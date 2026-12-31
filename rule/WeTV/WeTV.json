@@ -7,8 +7,8 @@
       "domain_suffix": [
         "vv.video.qq.com",
         "iflix.com",
-        "wetv.vip",
         "iflix-images.akamaized.net",
+        "wetv.vip",
         "wetvinfo.com"
       ],
       "ip_cidr": [
@@ -17,8 +17,8 @@
     },
     {
       "process_name": [
-        "com.tencent.qqlivei18n.us",
-        "com.tencent.qqlivei18n"
+        "com.tencent.qqlivei18n",
+        "com.tencent.qqlivei18n.us"
       ]
     }
   ],

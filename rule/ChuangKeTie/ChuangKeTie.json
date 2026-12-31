@@ -2,11 +2,11 @@
   "rules": [
     {
       "domain_suffix": [
+        "chuangkit.com",
         "ckt.cn",
-        "byfan.cn",
-        "huoziyin.cn",
         "huoziyin.com",
-        "chuangkit.com"
+        "huoziyin.cn",
+        "byfan.cn"
       ]
     }
   ],

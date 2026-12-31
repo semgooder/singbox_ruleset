@@ -3,14 +3,14 @@
     {
       "domain_suffix": [
         "unityedu.com",
-        "unity.com",
-        "unity3d.com",
-        "unity.cn",
-        "unity3dusercontent.com",
-        "multiplay.cn",
         "unityedu.com.cn",
+        "unity.cn",
+        "multiplay.cn",
         "unitychina.cn",
-        "unityedu.cn"
+        "unityedu.cn",
+        "unity3d.com",
+        "unity.com",
+        "unity3dusercontent.com"
       ]
     },
     {

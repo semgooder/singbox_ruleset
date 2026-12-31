@@ -2,10 +2,10 @@
   "rules": [
     {
       "domain_suffix": [
-        "akamai.com",
-        "akamaistream.net",
         "akamai.net",
         "akamaiedge.net",
+        "akamai.com",
+        "akamaistream.net",
         "akamaihd.net",
         "akamaized.net"
       ]

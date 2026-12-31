@@ -2,19 +2,19 @@
   "rules": [
     {
       "domain_suffix": [
-        "letv.com",
-        "sanguowudi.com",
-        "letvcdn.com",
-        "letv8.com",
-        "letvimg.com",
-        "le.com",
-        "letvstore.com",
-        "letvcloud.com",
-        "letvlive.com",
-        "lelecdn.com",
-        "lemall.com",
         "videougc.com",
-        "lecloud.com"
+        "letvcdn.com",
+        "lecloud.com",
+        "lemall.com",
+        "letv8.com",
+        "le.com",
+        "letvlive.com",
+        "sanguowudi.com",
+        "letvstore.com",
+        "letv.com",
+        "letvcloud.com",
+        "letvimg.com",
+        "lelecdn.com"
       ]
     }
   ],

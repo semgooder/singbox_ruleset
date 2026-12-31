@@ -5,9 +5,9 @@
         "www.googleapis.com"
       ],
       "domain_suffix": [
+        "googledrive.com",
         "googleusercontent.com",
         "drive.google.com",
-        "googledrive.com",
         "docs.google.com"
       ]
     },

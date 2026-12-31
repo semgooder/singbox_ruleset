@@ -2,23 +2,23 @@
   "rules": [
     {
       "domain_suffix": [
-        "dropboxforum.com",
-        "db.tt",
-        "dropbox.com",
-        "dropboxcaptcha.com",
         "dropbox.zendesk.com",
         "dropboxinsiders.com",
-        "dropbox-dns.com",
+        "dropboxmail.com",
+        "dropboxpartners.com",
+        "dropboxstatic.com",
+        "dropboxforum.com",
+        "dropboxusercontent.com",
+        "dropboxcaptcha.com",
+        "dropboxbusiness.com",
+        "dropbox.com",
+        "db.tt",
+        "getdropbox.com",
+        "paper-attachments.s3.amazonaws.com",
         "dropboxforums.com",
         "dropboxapi.com",
-        "dropboxmail.com",
-        "paper-attachments.s3.amazonaws.com",
-        "dropboxpartners.com",
-        "dropboxbusiness.com",
-        "dropbox.tech",
-        "dropboxusercontent.com",
-        "dropboxstatic.com",
-        "getdropbox.com"
+        "dropbox-dns.com",
+        "dropbox.tech"
       ]
     }
   ],

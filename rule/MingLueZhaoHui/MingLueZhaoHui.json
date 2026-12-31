@@ -2,24 +2,24 @@
   "rules": [
     {
       "domain_suffix": [
-        "supertool.net.cn",
-        "mzhen.com",
-        "3wnet.cn",
-        "mzfile.com",
-        "withdata.cn",
-        "touchjoint.com",
-        "miaozhen.cn",
-        "miaozhen.com",
-        "withwinds.com",
-        "touchjoin.com",
-        "admonitor.org",
-        "momentad.com",
-        "mzhen.cn",
-        "mzsvn.com",
         "grpindex.com",
         "mlt.pub",
+        "touchjoin.com",
+        "withwinds.com",
+        "mzsvn.com",
+        "miaozhen.com",
+        "xueto.com",
+        "miaozhen.cn",
+        "mzhen.com",
+        "withdata.cn",
+        "mzfile.com",
+        "momentad.com",
+        "admonitor.org",
+        "supertool.net.cn",
         "stfile.com",
-        "xueto.com"
+        "touchjoint.com",
+        "mzhen.cn",
+        "3wnet.cn"
       ]
     }
   ],

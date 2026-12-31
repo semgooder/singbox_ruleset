@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "jsdelivr.com",
         "jsdelivr.net",
+        "jsdelivr.com",
         "esm.run"
       ]
     }
