@@ -2,11 +2,11 @@
   "rules": [
     {
       "domain_suffix": [
-        "gotokeep.com",
         "calorietech.com",
         "keepcdn.com",
+        "keep.com",
         "keep.com.cn",
-        "keep.com"
+        "gotokeep.com"
       ]
     }
   ],

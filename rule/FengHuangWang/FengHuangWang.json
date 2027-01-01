@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "phoenixcenter.cn",
+        "ifengweekly.com",
         "phoenixtv.com",
+        "phoenixcenter.cn",
         "ifengimg.com",
+        "fengcx.com",
         "phoenixtv.com.cn",
         "ifeng.com",
-        "ifengweekly.com",
-        "fengcx.com",
         "fengedu.com",
         "fengzhibo.com.cn"
       ]

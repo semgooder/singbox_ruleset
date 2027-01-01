@@ -2,21 +2,21 @@
   "rules": [
     {
       "domain_suffix": [
-        "ip73.com",
-        "healthreach.hk",
         "s-rewards.hk",
         "smartoneholdings.com",
+        "s-cashonmobile.com",
         "hkcircleapp.com",
-        "wise-research.com",
-        "smartone.com",
-        "smartonesolutions.hk",
         "valuegb.com",
         "smartonerobotics.com",
-        "s-cashonmobile.com",
-        "homephoneplus.com",
-        "barkadahansasmartone.com",
         "sahabatsetiasmartone.com",
-        "smartonesolutions.com.hk"
+        "smartonesolutions.hk",
+        "smartone.com",
+        "smartonesolutions.com.hk",
+        "ip73.com",
+        "barkadahansasmartone.com",
+        "homephoneplus.com",
+        "wise-research.com",
+        "healthreach.hk"
       ]
     }
   ],

@@ -2,25 +2,25 @@
   "rules": [
     {
       "domain_suffix": [
-        "study-cloud.cn",
-        "wisestcloud.com",
-        "fzyun.cn",
-        "fzdzyun.cn",
-        "founderfx.cn",
-        "founderfx.com.cn",
-        "cloudpress.cn",
-        "founderss.cn",
-        "xiezixiansheng.com",
-        "fzdzyun.com",
-        "w2press.cn",
-        "founder.com.cn",
-        "study-cloud.com",
+        "fangzhengshufa.com",
         "newaircloud.com",
         "foundertype.com",
-        "fzdzyun.com.cn",
+        "study-cloud.cn",
+        "wisestcloud.com",
+        "founder.com.cn",
+        "xiezixiansheng.com",
+        "founderss.cn",
+        "study-cloud.com",
         "cloudpub.cn",
-        "fangzhengshufa.com",
-        "fzyun.net"
+        "w2press.cn",
+        "fzyun.cn",
+        "fzyun.net",
+        "fzdzyun.cn",
+        "cloudpress.cn",
+        "founderfx.cn",
+        "fzdzyun.com",
+        "fzdzyun.com.cn",
+        "founderfx.com.cn"
       ]
     }
   ],

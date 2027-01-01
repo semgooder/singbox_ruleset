@@ -2,15 +2,15 @@
   "rules": [
     {
       "process_name": [
-        "mstsc.exe",
         "ToDesk_Session.exe",
-        "CrashReport.exe",
-        "devcon.exe",
-        "SunloginClient.exe",
         "ToDesk_Service.exe",
+        "SunloginClient.exe",
+        "devcon.exe",
         "ToDesk.exe",
         "DriverInstaller.exe",
-        "ToDesk_Setup.exe"
+        "mstsc.exe",
+        "ToDesk_Setup.exe",
+        "CrashReport.exe"
       ]
     }
   ],

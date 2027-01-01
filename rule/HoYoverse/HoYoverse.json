@@ -2,17 +2,17 @@
   "rules": [
     {
       "domain_suffix": [
-        "hoyo.link",
-        "juequling.com",
-        "starrails.com",
-        "n0vadesktop.com",
-        "themisweeps.com",
-        "genshinimpact.com",
-        "hoyolab.com",
-        "yuanshen.com",
         "hoyoverse.com",
+        "yuanshen.com",
+        "hoyolab.com",
+        "themisweeps.com",
+        "starrails.com",
         "honkaiimpact3.com",
-        "honkaistarrail.com"
+        "honkaistarrail.com",
+        "genshinimpact.com",
+        "n0vadesktop.com",
+        "juequling.com",
+        "hoyo.link"
       ]
     }
   ],

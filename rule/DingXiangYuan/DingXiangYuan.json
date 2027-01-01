@@ -2,22 +2,22 @@
   "rules": [
     {
       "domain_suffix": [
-        "centerwatch.cn",
         "pubmed.cn",
-        "dxy.cn",
-        "linkmed.com.cn",
-        "mdnews.cn",
-        "dxy.me",
-        "dxy.com",
-        "dxycdn.com",
-        "guanlannet.com",
-        "crou.cn",
-        "0dxy.cn",
         "dxy.net",
-        "jobmd.cn",
+        "dxy.cn",
+        "0dxy.cn",
+        "dxyer.com",
+        "dxy.com",
         "biomart.cn",
         "dxyer.cn",
-        "dxyer.com"
+        "crou.cn",
+        "linkmed.com.cn",
+        "jobmd.cn",
+        "dxycdn.com",
+        "dxy.me",
+        "centerwatch.cn",
+        "mdnews.cn",
+        "guanlannet.com"
       ]
     }
   ],

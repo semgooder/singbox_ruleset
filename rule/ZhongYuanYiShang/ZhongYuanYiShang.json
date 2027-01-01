@@ -2,15 +2,15 @@
   "rules": [
     {
       "domain_suffix": [
-        "esound.cn",
-        "esound.net.cn",
-        "flymodem.net",
-        "flymodem.com.cn",
-        "iotboss.cn",
-        "esound.vip",
-        "earlymen.com.cn",
         "bjesound.com",
-        "flymodem.cn"
+        "flymodem.cn",
+        "iotboss.cn",
+        "esound.cn",
+        "flymodem.com.cn",
+        "earlymen.com.cn",
+        "flymodem.net",
+        "esound.net.cn",
+        "esound.vip"
       ]
     }
   ],

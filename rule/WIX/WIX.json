@@ -2,15 +2,15 @@
   "rules": [
     {
       "domain_suffix": [
-        "parastorage.com",
-        "wixsite.com",
-        "wixstatic.com",
-        "wixanswers.com",
-        "wix-code.com",
-        "wixmp.com",
         "wixapps.net",
+        "wixanswers.com",
+        "parastorage.com",
+        "wixstatic.com",
         "editorx.com",
-        "wix.com"
+        "wix-code.com",
+        "wixsite.com",
+        "wix.com",
+        "wixmp.com"
       ]
     }
   ],

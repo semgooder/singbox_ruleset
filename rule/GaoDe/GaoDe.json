@@ -3,14 +3,14 @@
     {
       "domain_suffix": [
         "amapauto.com",
-        "gaode.com",
         "autonavi.com",
         "a-map.cn",
-        "amap.com",
         "a-map.vip",
+        "gaode.com",
+        "amap.com",
+        "a-map.co",
         "a-map.link",
-        "anav.com",
-        "a-map.co"
+        "anav.com"
       ]
     }
   ],

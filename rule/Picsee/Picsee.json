@@ -2,12 +2,12 @@
   "rules": [
     {
       "domain_suffix": [
-        "picsee.co",
-        "pros.ee",
-        "pse.is",
         "pics.ee",
+        "picsee.co",
+        "pise.pw",
         "picsee.pro",
-        "pise.pw"
+        "pros.ee",
+        "pse.is"
       ]
     }
   ],

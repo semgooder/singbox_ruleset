@@ -2,21 +2,21 @@
   "rules": [
     {
       "domain_suffix": [
-        "spyjinx.com",
-        "easyanticheat.net",
-        "roborecall.com",
-        "battlebreakers.com",
-        "unrealtournament.com",
-        "epicgames.com",
-        "easy.ac",
-        "eac-cdn.com",
-        "paragon.com",
         "playparagon.com",
+        "eac-cdn.com",
+        "fortnite.com",
+        "paragon.com",
+        "easyanticheat.net",
         "shadowcomplex.com",
+        "unrealtournament.com",
+        "battlebreakers.com",
+        "easy.ac",
         "helpshift.com",
+        "spyjinx.com",
         "unrealengine.com",
         "epicgames.dev",
-        "fortnite.com"
+        "epicgames.com",
+        "roborecall.com"
       ]
     }
   ],

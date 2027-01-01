@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "deepin.io",
-        "uniontech.com",
-        "deepin.cn",
-        "deepin.org",
         "chinauos.com",
+        "deepin.com",
         "linglong.dev",
-        "deepin.com"
+        "deepin.io",
+        "deepin.org",
+        "uniontech.com",
+        "deepin.cn"
       ]
     }
   ],

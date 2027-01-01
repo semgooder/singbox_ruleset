@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "douban.fm",
         "doubanio.com",
+        "douban.fm",
         "douban.com"
       ]
     }

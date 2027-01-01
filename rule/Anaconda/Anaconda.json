@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "anaconda.org",
         "anaconda.cloud",
+        "anaconda.org",
         "conda.io",
         "anaconda.com"
       ]

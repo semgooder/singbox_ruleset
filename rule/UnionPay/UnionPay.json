@@ -2,22 +2,22 @@
   "rules": [
     {
       "domain_suffix": [
-        "airepay.net",
-        "unionpayintl.com",
+        "95516.com",
+        "cup62.cn",
+        "chinapayhongkong.com",
+        "95516.net",
+        "unionpay.net",
+        "unionpayintl.cn",
+        "unionpay.com",
+        "chinapay.cn",
         "chinapay.com",
         "chinaunionpay.com",
-        "chinapay.cn",
-        "chinapayhongkong.com",
+        "cup.com.cn",
+        "unionpayintl.com",
         "chinaunionpay.com.cn",
         "unionpaysecure.com",
-        "cup62.cn",
-        "95516.com",
-        "unionpay.net",
-        "95516.net",
-        "cup.com.cn",
-        "unionpay.com",
-        "unionpayintl.cn",
-        "chinaunionpay.net"
+        "chinaunionpay.net",
+        "airepay.net"
       ]
     }
   ],

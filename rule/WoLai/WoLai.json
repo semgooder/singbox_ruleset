@@ -2,11 +2,11 @@
   "rules": [
     {
       "domain_suffix": [
-        "wol.tv",
-        "wolai.ren",
-        "woyun.work",
+        "wolai.com",
         "wostatic.cn",
-        "wolai.com"
+        "woyun.work",
+        "wolai.ren",
+        "wol.tv"
       ]
     }
   ],
