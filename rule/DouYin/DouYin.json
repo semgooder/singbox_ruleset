@@ -6,17 +6,17 @@
         "v5-dy-o-abtest.zjcdn.com"
       ],
       "domain_suffix": [
-        "toutiao.com",
-        "douyincdn.com",
-        "ixigua.com",
-        "ixiguavideo.com",
-        "douyinstatic.com",
         "douyinvod.com",
+        "douyincdn.com",
+        "pstatp.com",
+        "ixiguavideo.com",
         "idouyinvod.com",
+        "douyinpic.com",
+        "ixigua.com",
+        "douyinstatic.com",
         "snssdk.com",
         "amemv.com",
-        "pstatp.com",
-        "douyinpic.com"
+        "toutiao.com"
       ]
     }
   ],

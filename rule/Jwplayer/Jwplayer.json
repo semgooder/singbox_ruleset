@@ -2,11 +2,11 @@
   "rules": [
     {
       "domain_suffix": [
+        "jwpcdn.com",
         "jwplatform.com",
         "jwpsrv.com",
-        "jwpltx.com",
         "jwplayer.com",
-        "jwpcdn.com"
+        "jwpltx.com"
       ]
     }
   ],

@@ -2,21 +2,21 @@
   "rules": [
     {
       "domain_suffix": [
-        "flymeauto.com",
-        "meizu.cn",
-        "meiklife.cn",
-        "lipro.com",
-        "meizuapi.com",
-        "meizu.com",
-        "flyme.com",
-        "mzssp.cn",
+        "mzres.com",
         "flyme.net",
         "mklink.com.cn",
-        "mblu.com",
-        "mzres.com",
-        "lipro.net",
+        "lipro.com",
+        "mzssp.cn",
+        "flymeauto.com",
+        "meiklife.cn",
+        "meizuapi.com",
         "flyme.cn",
-        "meizu.com.hk"
+        "meizu.com",
+        "mblu.com",
+        "meizu.cn",
+        "meizu.com.hk",
+        "lipro.net",
+        "flyme.com"
       ]
     }
   ],

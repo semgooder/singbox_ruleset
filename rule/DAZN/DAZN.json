@@ -5,23 +5,23 @@
         "voddazn"
       ],
       "domain_suffix": [
-        "control.kochava.com",
-        "dcalivedazn.akamaized.net",
-        "dc2-vodhls-perform.secure.footprint.net",
         "dca-ll-livedazn-dznlivejp.s.llnwi.net",
-        "d1sgwhnao7452x.cloudfront.net",
-        "indaznlab.com",
-        "dazn.com",
-        "dazndn.com",
-        "intercom.io",
-        "s.yimg.jp",
+        "control.kochava.com",
+        "dcblivedazn.akamaized.net",
         "dca-ll-voddazn-dznvodjp.s.llnwi.net",
-        "sentry.io",
+        "s.yimg.jp",
+        "d1sgwhnao7452x.cloudfront.net",
+        "dazndn.com",
+        "dazn.com",
         "indazn.com",
-        "dazn-api.com",
-        "d151l6v8er5bdm.cloudfront.net",
+        "dc2-vodhls-perform.secure.footprint.net",
+        "sentry.io",
         "logx.optimizely.com",
-        "dcblivedazn.akamaized.net"
+        "d151l6v8er5bdm.cloudfront.net",
+        "dcalivedazn.akamaized.net",
+        "indaznlab.com",
+        "intercom.io",
+        "dazn-api.com"
       ]
     }
   ],

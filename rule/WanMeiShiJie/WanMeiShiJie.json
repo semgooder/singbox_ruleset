@@ -2,16 +2,16 @@
   "rules": [
     {
       "domain_suffix": [
+        "laohu.com",
+        "wmupd.com.cn",
+        "csgo.com.cn",
+        "wmwm.com",
         "counter-strike.com.cn",
         "pwrdoverseas.com",
-        "wanmei.net",
-        "pwrdoverseagame.com",
-        "csgo.com.cn",
-        "wmupd.com.cn",
-        "wmwm.com",
-        "laohu.com",
         "wmupd.com",
+        "wanmei.net",
         "wanmei.com",
+        "pwrdoverseagame.com",
         "counter-strike.cn"
       ]
     }

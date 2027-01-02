@@ -2,25 +2,25 @@
   "rules": [
     {
       "domain_suffix": [
-        "luyanhui.com",
-        "6imgcss.cn",
-        "imgjs6.cn",
+        "6rooms.com",
+        "6static.cn",
+        "6.com.cn",
         "sixstatic.cn",
         "wwwstatic.cn",
-        "6staticcdn.cn",
-        "6static.cn",
-        "6webimg.cn",
-        "webimgs.cn",
-        "6.cn",
         "6resource.cn",
-        "6rooms.com",
-        "huanpeng.com",
-        "6.com.cn",
-        "xiu123.cn",
         "footbig.com",
+        "6webimg.cn",
+        "xiu123.cn",
+        "huanpeng.com",
+        "luyanhui.com",
+        "faceroom.cn",
+        "imgjs6.cn",
         "ccpod.com",
         "sixresource.cn",
-        "faceroom.cn"
+        "6imgcss.cn",
+        "6staticcdn.cn",
+        "webimgs.cn",
+        "6.cn"
       ]
     }
   ],

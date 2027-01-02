@@ -2,22 +2,22 @@
   "rules": [
     {
       "domain_suffix": [
-        "tynt.com",
         "nytco.com",
-        "d3q1qj9jzsu8nw.cloudfront.net",
-        "nytimes.com",
-        "nytlog.com",
-        "d3lar09xbwlsge.cloudfront.net",
-        "nyt.com",
-        "dc8xl0ndzn2cb.cloudfront.net",
-        "nytcn.me",
-        "nytimg.com",
-        "timestalks.com",
         "nyti.ms",
+        "timestalks.com",
+        "d3lar09xbwlsge.cloudfront.net",
         "d1f1eryiqyjs0r.cloudfront.net",
+        "nyt.com",
+        "nytcn.me",
+        "dc8xl0ndzn2cb.cloudfront.net",
+        "d3q1qj9jzsu8nw.cloudfront.net",
+        "nytlog.com",
+        "nytchina.com",
+        "nytimes.com",
         "nyt.net",
+        "nytimg.com",
         "nytstyle.com",
-        "nytchina.com"
+        "tynt.com"
       ]
     }
   ],

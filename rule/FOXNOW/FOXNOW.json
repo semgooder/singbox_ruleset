@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "fox.com",
         "foxdcg.com",
+        "fox.com",
         "uplynk.com"
       ]
     }

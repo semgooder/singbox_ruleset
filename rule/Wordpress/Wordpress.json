@@ -3,13 +3,13 @@
     {
       "domain_suffix": [
         "wordpress.org",
+        "wordpress.com",
         "wp-themes.com",
         "wp.com",
         "wordpress.tv",
         "videopress.com",
-        "wordpress.com",
-        "wpvip.com",
-        "w.org"
+        "w.org",
+        "wpvip.com"
       ]
     }
   ],

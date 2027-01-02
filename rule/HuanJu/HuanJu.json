@@ -2,26 +2,26 @@
   "rules": [
     {
       "domain_suffix": [
-        "duowan.com.cn",
-        "yy.com",
-        "duowan.com",
-        "huanjuyun.com",
-        "huanju.net",
-        "yy.com.cn",
-        "duowan.cn",
-        "yygamedev.com",
         "hiido.net",
-        "yyclouds.com",
-        "5253.com",
-        "hiido.cn",
-        "blogchina.org",
-        "huanju.cn",
-        "dwstatic.com",
-        "hiido.com",
-        "yystatic.com",
+        "huanju.net",
         "zhiniu8.com",
+        "yystatic.com",
+        "blogchina.org",
+        "yy.com",
+        "dwstatic.com",
+        "duowan.cn",
+        "duowan.com",
         "chinaduo.com",
-        "c19ce66ff87253fdda68740edcb7ce3b.v.smtcdns.net"
+        "yy.com.cn",
+        "yyclouds.com",
+        "c19ce66ff87253fdda68740edcb7ce3b.v.smtcdns.net",
+        "huanju.cn",
+        "huanjuyun.com",
+        "duowan.com.cn",
+        "yygamedev.com",
+        "hiido.com",
+        "5253.com",
+        "hiido.cn"
       ]
     }
   ],

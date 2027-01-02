@@ -2,21 +2,21 @@
   "rules": [
     {
       "domain_suffix": [
-        "peoplerail.com",
-        "tdpress.com",
-        "crecc.com.cn",
         "95572.com",
-        "china-railway.com.cn",
         "creip.cn",
-        "95306.cn",
-        "crscl.com.cn",
-        "crct.com",
-        "rails.cn",
-        "china-ric.com",
+        "peoplerail.com",
         "nntlj.com",
-        "gzrailway.com.cn",
         "12306.cn",
-        "cre.cn"
+        "cre.cn",
+        "95306.cn",
+        "rails.cn",
+        "crecc.com.cn",
+        "tdpress.com",
+        "crscl.com.cn",
+        "gzrailway.com.cn",
+        "china-ric.com",
+        "china-railway.com.cn",
+        "crct.com"
       ]
     }
   ],

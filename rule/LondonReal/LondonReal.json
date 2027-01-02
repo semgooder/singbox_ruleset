@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "freedomplatform.tv",
-        "londonreal.tv"
+        "londonreal.tv",
+        "freedomplatform.tv"
       ]
     }
   ],

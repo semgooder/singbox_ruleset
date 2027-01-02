@@ -2,8 +2,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "jquerymobile.com",
         "jquery.com",
+        "jquerymobile.com",
         "jqueryui.com"
       ]
     }

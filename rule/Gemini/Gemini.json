@@ -2,9 +2,9 @@
   "rules": [
     {
       "domain": [
-        "makersuite.google.com",
+        "alkalimakersuite-pa.clients6.google.com",
         "ai.google.dev",
-        "alkalimakersuite-pa.clients6.google.com"
+        "makersuite.google.com"
       ],
       "domain_keyword": [
         "generativelanguage",
@@ -12,13 +12,13 @@
         "developerprofiles"
       ],
       "domain_suffix": [
-        "gemini.google.com",
-        "apis.google.com",
-        "bard.google.com",
-        "proactivebackend-pa.googleapis.com",
-        "deepmind.google",
         "generativeai.google",
-        "deepmind.com"
+        "gemini.google.com",
+        "deepmind.com",
+        "proactivebackend-pa.googleapis.com",
+        "bard.google.com",
+        "apis.google.com",
+        "deepmind.google"
       ]
     }
   ],

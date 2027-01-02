@@ -2,21 +2,21 @@
   "rules": [
     {
       "domain_suffix": [
-        "racked.com",
-        "voxmedia.com",
         "sbnation.com",
-        "eater.com",
+        "racked.com",
         "vox.com",
+        "voxmedia.com",
+        "curbed.com",
+        "polygon.com",
         "voxcreative.com",
-        "funnyordie.com",
         "voxops.net",
         "theverge.com",
-        "voxfieldguide.com",
-        "polygon.com",
-        "meridian.net",
-        "curbed.com",
         "cstatic.net",
+        "voxfieldguide.com",
+        "eater.com",
+        "funnyordie.com",
         "vox-cdn.com",
+        "meridian.net",
         "recode.net"
       ]
     }

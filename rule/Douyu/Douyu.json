@@ -2,19 +2,19 @@
   "rules": [
     {
       "domain_suffix": [
-        "douyucdn2.cn",
-        "guguyuyin.com",
+        "douyu.com",
+        "douyuscdn.com",
         "bytefcdnrd.com",
         "doyonoc.com",
-        "douyucdn.cn",
-        "douyu.com",
-        "douyupcdn.cn",
-        "douyuba.cn",
-        "douyuscdn.com",
-        "douyutv.com",
         "edgesrv.com",
         "oywtv.com",
-        "douyu.tv"
+        "douyutv.com",
+        "douyuba.cn",
+        "douyu.tv",
+        "douyucdn2.cn",
+        "douyupcdn.cn",
+        "douyucdn.cn",
+        "guguyuyin.com"
       ]
     }
   ],

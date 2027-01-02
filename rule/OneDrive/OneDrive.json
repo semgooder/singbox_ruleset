@@ -3,23 +3,23 @@
     {
       "domain_keyword": [
         "1drv",
-        "skydrive",
-        "onedrive"
+        "onedrive",
+        "skydrive"
       ],
       "domain_suffix": [
-        "onedrive.com",
-        "storage.msn.com",
-        "spoprod-a.akamaihd.net",
+        "oneclient.sfx.ms",
+        "onedrive.live.com",
+        "microsoftpersonalcontent.com",
+        "sharepoint.com",
         "photos.live.com",
         "storage.live.com",
+        "storage.msn.com",
+        "spoprod-a.akamaihd.net",
+        "onedrive.com",
         "livefilestore.com",
         "1drv.com",
-        "onedrive.live.com",
-        "skydrive.wns.windows.com",
         "sharepointonline.com",
-        "sharepoint.com",
-        "microsoftpersonalcontent.com",
-        "oneclient.sfx.ms"
+        "skydrive.wns.windows.com"
       ]
     },
     {

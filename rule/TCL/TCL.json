@@ -2,13 +2,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "hmeng.cn",
-        "alcatel-home.com",
         "tcl.com.cn",
         "alcatelmobile.com",
         "blackberry.com",
-        "tcl.com",
-        "hmeng.net.cn"
+        "hmeng.net.cn",
+        "hmeng.cn",
+        "alcatel-home.com",
+        "tcl.com"
       ]
     }
   ],
